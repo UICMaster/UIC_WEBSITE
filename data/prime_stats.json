@@ -161,20 +161,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 2113886,
-            "summoner_name": "FTH Shawk#STORM",
-            "name": "Shaawk",
-            "is_leader": true,
-            "updated_at": "2026-11-19T03:05:33.492369+01:00"
-          },
-          {
-            "id": 2322323,
-            "summoner_name": "Hextech Inventor#ARCAN",
-            "name": "LiWaKk",
-            "is_leader": false,
-            "updated_at": "2026-10-15T04:35:33.881420+02:00"
-          },
-          {
             "id": 2328012,
             "summoner_name": "Rising Sun#MUGEN",
             "name": "ilgatino",
@@ -194,6 +180,20 @@
             "name": "Timesh",
             "is_leader": true,
             "updated_at": "2026-11-19T03:05:33.485199+01:00"
+          },
+          {
+            "id": 2322323,
+            "summoner_name": "Hextech Inventor#ARCAN",
+            "name": "LiWaKk",
+            "is_leader": false,
+            "updated_at": "2026-10-15T04:35:33.881420+02:00"
+          },
+          {
+            "id": 2113886,
+            "summoner_name": "FTH Shawk#STORM",
+            "name": "Shaawk",
+            "is_leader": true,
+            "updated_at": "2026-11-19T03:05:33.492369+01:00"
           }
         ]
       },
@@ -253,18 +253,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1027583,
-            "summoner_name": "TS Sh0ckZzi#OWO",
-            "name": "Sh0ckZz",
-            "is_leader": false,
-            "updated_at": "2026-11-24T03:06:52.958855+01:00"
-          },
-          {
-            "id": 1810590,
-            "summoner_name": "TS Jola27#UWU",
-            "name": "Jola27",
-            "is_leader": false,
-            "updated_at": "2026-11-24T03:06:52.950442+01:00"
+            "id": 2297250,
+            "summoner_name": "TS Adonis#goat",
+            "name": "Bayrischer Adonis",
+            "is_leader": true,
+            "updated_at": "2026-11-24T03:21:58.506286+01:00"
           },
           {
             "id": 2196272,
@@ -274,18 +267,25 @@
             "updated_at": "2026-11-24T03:06:52.956148+01:00"
           },
           {
-            "id": 2297250,
-            "summoner_name": "TS Adonis#goat",
-            "name": "Bayrischer Adonis",
-            "is_leader": true,
-            "updated_at": "2026-11-24T03:21:58.506286+01:00"
-          },
-          {
             "id": 2327930,
             "summoner_name": "TS Two Door#2dor",
             "name": "Two Door",
             "is_leader": false,
             "updated_at": "2026-11-24T03:21:58.519767+01:00"
+          },
+          {
+            "id": 1810590,
+            "summoner_name": "TS Jola27#UWU",
+            "name": "Jola27",
+            "is_leader": false,
+            "updated_at": "2026-11-24T03:06:52.950442+01:00"
+          },
+          {
+            "id": 1027583,
+            "summoner_name": "TS Sh0ckZzi#OWO",
+            "name": "Sh0ckZz",
+            "is_leader": false,
+            "updated_at": "2026-11-24T03:06:52.958855+01:00"
           }
         ]
       },
@@ -345,18 +345,18 @@
         ],
         "enemy_lineup": [
           {
-            "id": 625181,
-            "summoner_name": "Jakoo#Okayu",
-            "name": "Jakoo_",
-            "is_leader": true,
-            "updated_at": "2026-11-24T03:55:58.957586+01:00"
-          },
-          {
             "id": 1177029,
             "summoner_name": "muxx1#muxx1",
             "name": "muxxeins",
             "is_leader": false,
             "updated_at": "2026-11-24T03:55:58.966405+01:00"
+          },
+          {
+            "id": 2013853,
+            "summoner_name": "Cryptic#14AD",
+            "name": "Cryptic_Vision",
+            "is_leader": false,
+            "updated_at": "2026-11-24T03:55:58.974026+01:00"
           },
           {
             "id": 1238608,
@@ -366,18 +366,18 @@
             "updated_at": "2026-11-24T03:55:58.968830+01:00"
           },
           {
+            "id": 625181,
+            "summoner_name": "Jakoo#Okayu",
+            "name": "Jakoo_",
+            "is_leader": true,
+            "updated_at": "2026-11-24T03:55:58.957586+01:00"
+          },
+          {
             "id": 1591006,
             "summoner_name": "MOJOxy#TOWA",
             "name": "Mojoxy",
             "is_leader": true,
             "updated_at": "2026-11-29T04:55:44.721159+01:00"
-          },
-          {
-            "id": 2013853,
-            "summoner_name": "Cryptic#14AD",
-            "name": "Cryptic_Vision",
-            "is_leader": false,
-            "updated_at": "2026-11-24T03:55:58.974026+01:00"
           }
         ]
       },
@@ -437,20 +437,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1072794,
-            "summoner_name": "lbfxd#EUW",
-            "name": "LittleBigFail",
-            "is_leader": true,
-            "updated_at": "2026-11-22T23:51:27.524097+01:00"
-          },
-          {
-            "id": 1549607,
-            "summoner_name": "Geeses#EUW",
-            "name": "Geeses123",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:57:41.450586+02:00"
-          },
-          {
             "id": 1565123,
             "summoner_name": "Dieter Bowlen#EUW",
             "name": "Newtune",
@@ -463,6 +449,20 @@
             "name": "Nightwalk3r",
             "is_leader": true,
             "updated_at": "2026-11-22T23:51:27.517581+01:00"
+          },
+          {
+            "id": 1549607,
+            "summoner_name": "Geeses#EUW",
+            "name": "Geeses123",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:57:41.450586+02:00"
+          },
+          {
+            "id": 1072794,
+            "summoner_name": "lbfxd#EUW",
+            "name": "LittleBigFail",
+            "is_leader": true,
+            "updated_at": "2026-11-22T23:51:27.524097+01:00"
           },
           {
             "id": 2113818,
@@ -529,25 +529,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1388057,
-            "summoner_name": "BS Beat#0707",
-            "name": "BS Beat",
-            "is_leader": true,
-            "updated_at": "2026-11-29T07:05:17.046187+01:00"
-          },
-          {
             "id": 1882476,
             "summoner_name": "Stevie Nicks#Fan",
             "name": "bs yossy",
             "is_leader": true,
             "updated_at": "2026-11-22T03:24:22.573659+01:00"
-          },
-          {
-            "id": 2032954,
-            "summoner_name": "AveCaesarSalad#RSC",
-            "name": "avecaesarsalad",
-            "is_leader": false,
-            "updated_at": "2026-11-29T04:52:15.634374+01:00"
           },
           {
             "id": 2070898,
@@ -562,6 +548,20 @@
             "name": "ewsha",
             "is_leader": true,
             "updated_at": "2026-11-22T03:24:22.579443+01:00"
+          },
+          {
+            "id": 1388057,
+            "summoner_name": "BS Beat#0707",
+            "name": "BS Beat",
+            "is_leader": true,
+            "updated_at": "2026-11-29T07:05:17.046187+01:00"
+          },
+          {
+            "id": 2032954,
+            "summoner_name": "AveCaesarSalad#RSC",
+            "name": "avecaesarsalad",
+            "is_leader": false,
+            "updated_at": "2026-11-29T04:52:15.634374+01:00"
           }
         ]
       },
@@ -779,11 +779,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1031450,
-            "summoner_name": "ECO SmartCarry#ECO",
-            "name": "smartcarry",
-            "is_leader": false,
-            "updated_at": "2026-10-18T04:05:57.450949+02:00"
+            "id": 1697000,
+            "summoner_name": "Nefαriøus#EUW",
+            "name": "KrystalXX",
+            "is_leader": true,
+            "updated_at": "2026-11-16T03:20:41.543771+01:00"
           },
           {
             "id": 1592392,
@@ -793,11 +793,11 @@
             "updated_at": "2026-11-16T03:20:41.538978+01:00"
           },
           {
-            "id": 1697000,
-            "summoner_name": "Nefαriøus#EUW",
-            "name": "KrystalXX",
-            "is_leader": true,
-            "updated_at": "2026-11-16T03:20:41.543771+01:00"
+            "id": 2016365,
+            "summoner_name": "Shade#ATK",
+            "name": "Mr Shade",
+            "is_leader": false,
+            "updated_at": "2026-11-13T07:50:45.434359+01:00"
           },
           {
             "id": 1786006,
@@ -807,11 +807,11 @@
             "updated_at": "2026-09-24T13:47:51.818733+02:00"
           },
           {
-            "id": 2016365,
-            "summoner_name": "Shade#ATK",
-            "name": "Mr Shade",
+            "id": 1031450,
+            "summoner_name": "ECO SmartCarry#ECO",
+            "name": "smartcarry",
             "is_leader": false,
-            "updated_at": "2026-11-13T07:50:45.434359+01:00"
+            "updated_at": "2026-10-18T04:05:57.450949+02:00"
           }
         ]
       },
@@ -871,6 +871,13 @@
         ],
         "enemy_lineup": [
           {
+            "id": 1537889,
+            "summoner_name": "RightClick#Noxus",
+            "name": "HardRightClick",
+            "is_leader": false,
+            "updated_at": "2026-11-29T14:51:08.592212+01:00"
+          },
+          {
             "id": 1296633,
             "summoner_name": "KilianYeah#LUST",
             "name": "WinFirewall",
@@ -878,25 +885,18 @@
             "updated_at": "2026-09-24T13:48:37.605193+02:00"
           },
           {
-            "id": 1403099,
-            "summoner_name": "lLionl#EUW",
-            "name": "lLionl",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:23:48.381210+01:00"
-          },
-          {
-            "id": 1537889,
-            "summoner_name": "RightClick#Noxus",
-            "name": "HardRightClick",
-            "is_leader": false,
-            "updated_at": "2026-11-10T17:21:18.577743+01:00"
-          },
-          {
             "id": 1667674,
             "summoner_name": "Barukii#001",
             "name": "Barukii",
             "is_leader": false,
             "updated_at": "2026-11-07T19:23:48.386487+01:00"
+          },
+          {
+            "id": 1403099,
+            "summoner_name": "lLionl#EUW",
+            "name": "lLionl",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:23:48.381210+01:00"
           },
           {
             "id": 2083102,
@@ -963,25 +963,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1427991,
-            "summoner_name": "OttoVonRizzmarck#EUW",
-            "name": "Seemlol",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:23:50.496700+01:00"
-          },
-          {
             "id": 1815010,
             "summoner_name": "Ox Vyzion#EUW",
             "name": "Vyzion",
             "is_leader": false,
             "updated_at": "2026-09-24T13:47:45.569649+02:00"
-          },
-          {
-            "id": 2157175,
-            "summoner_name": "Amad Diallo#MUFC",
-            "name": "vicketicke",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:47:45.566616+02:00"
           },
           {
             "id": 2319396,
@@ -991,11 +977,25 @@
             "updated_at": "2026-09-30T04:07:29.331789+02:00"
           },
           {
+            "id": 1427991,
+            "summoner_name": "OttoVonRizzmarck#EUW",
+            "name": "Seemlol",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:23:50.496700+01:00"
+          },
+          {
             "id": 2319733,
             "summoner_name": "TheLegend27#FNFN",
             "name": "bloemkoolenjoyer",
             "is_leader": false,
             "updated_at": "2026-09-24T13:47:45.573236+02:00"
+          },
+          {
+            "id": 2157175,
+            "summoner_name": "Amad Diallo#MUFC",
+            "name": "vicketicke",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:47:45.566616+02:00"
           }
         ]
       },
@@ -1055,6 +1055,13 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2014321,
+            "summoner_name": "BTZ Duke#ADC",
+            "name": "Pwnny",
+            "is_leader": true,
+            "updated_at": "2026-11-18T20:51:29.233844+01:00"
+          },
+          {
             "id": 1570070,
             "summoner_name": "Tiara#0000",
             "name": "Ilmo Rapeli",
@@ -1067,13 +1074,6 @@
             "name": "Brathee",
             "is_leader": false,
             "updated_at": "2026-09-25T08:06:33.265571+02:00"
-          },
-          {
-            "id": 2014321,
-            "summoner_name": "BTZ Duke#ADC",
-            "name": "Pwnny",
-            "is_leader": true,
-            "updated_at": "2026-11-18T20:51:29.233844+01:00"
           },
           {
             "id": 2319515,
@@ -1147,11 +1147,18 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1299196,
-            "summoner_name": "Nivi#Kiwi",
-            "name": "NiviTheKiwi",
+            "id": 2328785,
+            "summoner_name": "NerVer#1511",
+            "name": "NerVer",
             "is_leader": false,
-            "updated_at": "2026-11-22T17:36:29.871918+01:00"
+            "updated_at": "2026-10-13T04:25:56.369376+02:00"
+          },
+          {
+            "id": 2328786,
+            "summoner_name": "Elloy#KING",
+            "name": "Elloy",
+            "is_leader": true,
+            "updated_at": "2026-11-12T03:25:46.457774+01:00"
           },
           {
             "id": 1651698,
@@ -1168,18 +1175,11 @@
             "updated_at": "2026-11-12T03:25:46.462878+01:00"
           },
           {
-            "id": 2328785,
-            "summoner_name": "NerVer#1511",
-            "name": "NerVer",
+            "id": 1299196,
+            "summoner_name": "Nivi#Kiwi",
+            "name": "NiviTheKiwi",
             "is_leader": false,
-            "updated_at": "2026-10-13T04:25:56.369376+02:00"
-          },
-          {
-            "id": 2328786,
-            "summoner_name": "Elloy#KING",
-            "name": "Elloy",
-            "is_leader": true,
-            "updated_at": "2026-11-12T03:25:46.457774+01:00"
+            "updated_at": "2026-11-22T17:36:29.871918+01:00"
           }
         ]
       },
@@ -1239,6 +1239,13 @@
         ],
         "enemy_lineup": [
           {
+            "id": 1556711,
+            "summoner_name": "eLS Atrex#1227",
+            "name": "Atrex25",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:47:48.708299+02:00"
+          },
+          {
             "id": 1548683,
             "summoner_name": "eLS Maxii#CHLOL",
             "name": "Maxii__",
@@ -1246,18 +1253,11 @@
             "updated_at": "2026-11-09T03:08:02.673695+01:00"
           },
           {
-            "id": 1553753,
-            "summoner_name": "eLS Xenomorphe#EUW12",
-            "name": "Xenomorphe",
-            "is_leader": true,
-            "updated_at": "2026-11-09T03:08:02.670543+01:00"
-          },
-          {
-            "id": 1556711,
-            "summoner_name": "eLS Atrex#1227",
-            "name": "Atrex25",
+            "id": 2327116,
+            "summoner_name": "eLS NIC#012",
+            "name": "NNIIICC",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:47:48.708299+02:00"
+            "updated_at": "2026-10-03T04:07:56.402567+02:00"
           },
           {
             "id": 2268363,
@@ -1267,11 +1267,11 @@
             "updated_at": "2026-09-24T13:47:48.705361+02:00"
           },
           {
-            "id": 2327116,
-            "summoner_name": "eLS NIC#012",
-            "name": "NNIIICC",
-            "is_leader": false,
-            "updated_at": "2026-10-03T04:07:56.402567+02:00"
+            "id": 1553753,
+            "summoner_name": "eLS Xenomorphe#EUW12",
+            "name": "Xenomorphe",
+            "is_leader": true,
+            "updated_at": "2026-11-09T03:08:02.670543+01:00"
           }
         ]
       }
@@ -1484,6 +1484,13 @@
             "updated_at": "2026-11-23T03:06:50.527460+01:00"
           },
           {
+            "id": 1982023,
+            "summoner_name": "Kritox#sun",
+            "name": "xKritox",
+            "is_leader": false,
+            "updated_at": "2026-11-08T03:26:23.985175+01:00"
+          },
+          {
             "id": 1590157,
             "summoner_name": "ND Ülnn#NEWD",
             "name": "Jwugi",
@@ -1496,13 +1503,6 @@
             "name": "Jeteys",
             "is_leader": false,
             "updated_at": "2026-11-08T03:26:23.983561+01:00"
-          },
-          {
-            "id": 1982023,
-            "summoner_name": "Kritox#sun",
-            "name": "xKritox",
-            "is_leader": false,
-            "updated_at": "2026-11-08T03:26:23.985175+01:00"
           },
           {
             "id": 2325529,
@@ -1569,11 +1569,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1400894,
-            "summoner_name": "snowmantimmi#999",
-            "name": "snowman timmi",
-            "is_leader": true,
-            "updated_at": "2026-11-15T18:36:09.361173+01:00"
+            "id": 1984387,
+            "summoner_name": "ARR BumbsLump#JUCY",
+            "name": "Maddin2002",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:50:57.876097+01:00"
           },
           {
             "id": 1595749,
@@ -1581,13 +1581,6 @@
             "name": "TheRilex",
             "is_leader": false,
             "updated_at": "2026-11-07T19:50:57.882074+01:00"
-          },
-          {
-            "id": 1984387,
-            "summoner_name": "ARR BumbsLump#JUCY",
-            "name": "Maddin2002",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:50:57.876097+01:00"
           },
           {
             "id": 2184590,
@@ -1602,6 +1595,13 @@
             "name": "xXspeedXx2",
             "is_leader": false,
             "updated_at": "2026-11-07T19:50:57.879220+01:00"
+          },
+          {
+            "id": 1400894,
+            "summoner_name": "snowmantimmi#999",
+            "name": "snowman timmi",
+            "is_leader": true,
+            "updated_at": "2026-11-15T18:36:09.361173+01:00"
           }
         ]
       },
@@ -1661,27 +1661,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1461087,
-            "summoner_name": "akaS4b0#EUW",
-            "name": "akaS4b0",
-            "is_leader": false,
-            "updated_at": "2026-09-19T16:14:49.614476+02:00"
-          },
-          {
-            "id": 1583833,
-            "summoner_name": "Scyphosia#Jelly",
-            "name": "Scyphosia",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:28:28.548342+01:00"
-          },
-          {
-            "id": 1634766,
-            "summoner_name": "send paw pics#wolke",
-            "name": "Wolkenbruchtotem",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:28:28.538846+01:00"
-          },
-          {
             "id": 2025605,
             "summoner_name": "パイク#キツネ",
             "name": "Vischerkarpfen",
@@ -1694,6 +1673,27 @@
             "name": "Ninetale",
             "is_leader": false,
             "updated_at": "2026-09-19T16:14:49.602742+02:00"
+          },
+          {
+            "id": 1634766,
+            "summoner_name": "send paw pics#wolke",
+            "name": "Wolkenbruchtotem",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:28:28.538846+01:00"
+          },
+          {
+            "id": 1583833,
+            "summoner_name": "Scyphosia#Jelly",
+            "name": "Scyphosia",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:28:28.548342+01:00"
+          },
+          {
+            "id": 1461087,
+            "summoner_name": "akaS4b0#EUW",
+            "name": "akaS4b0",
+            "is_leader": false,
+            "updated_at": "2026-09-19T16:14:49.614476+02:00"
           }
         ]
       },
@@ -1753,6 +1753,13 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2097218,
+            "summoner_name": "ESB Bardini#ESB",
+            "name": "Bardini",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:28:30.644375+01:00"
+          },
+          {
             "id": 515587,
             "summoner_name": "ESB D3athStar#5212",
             "name": "D3athStar",
@@ -1767,25 +1774,18 @@
             "updated_at": "2026-09-19T17:28:37.417265+02:00"
           },
           {
-            "id": 1572976,
-            "summoner_name": "ESB Raidenkuchen#Cake",
-            "name": "Raidenkuchen",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:28:30.648714+01:00"
-          },
-          {
-            "id": 2097218,
-            "summoner_name": "ESB Bardini#ESB",
-            "name": "Bardini",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:28:30.644375+01:00"
-          },
-          {
             "id": 2324133,
             "summoner_name": "ESB HAMD1#1919",
             "name": "hamdi2121",
             "is_leader": false,
             "updated_at": "2026-09-19T17:28:37.421181+02:00"
+          },
+          {
+            "id": 1572976,
+            "summoner_name": "ESB Raidenkuchen#Cake",
+            "name": "Raidenkuchen",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:28:30.648714+01:00"
           }
         ]
       },
@@ -1845,13 +1845,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 701877,
-            "summoner_name": "LowIQHighDPS#Parse",
-            "name": "LowIQHighDPS",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:35:46.979313+01:00"
-          },
-          {
             "id": 970442,
             "summoner_name": "Blade2157#COHE",
             "name": "Blade2157",
@@ -1859,11 +1852,11 @@
             "updated_at": "2026-11-07T19:35:46.975839+01:00"
           },
           {
-            "id": 1880503,
-            "summoner_name": "fairy#mori",
-            "name": "FairyMori",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:35:46.973046+01:00"
+            "id": 2286507,
+            "summoner_name": "Estarossa#U7G",
+            "name": "User7Gaming",
+            "is_leader": true,
+            "updated_at": "2026-11-15T03:11:18.676398+01:00"
           },
           {
             "id": 2284753,
@@ -1873,11 +1866,18 @@
             "updated_at": "2026-11-07T19:35:46.970115+01:00"
           },
           {
-            "id": 2286507,
-            "summoner_name": "Estarossa#U7G",
-            "name": "User7Gaming",
-            "is_leader": true,
-            "updated_at": "2026-11-15T03:11:18.676398+01:00"
+            "id": 701877,
+            "summoner_name": "LowIQHighDPS#Parse",
+            "name": "LowIQHighDPS",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:35:46.979313+01:00"
+          },
+          {
+            "id": 1880503,
+            "summoner_name": "fairy#mori",
+            "name": "FairyMori",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:35:46.973046+01:00"
           }
         ]
       },
@@ -1937,18 +1937,18 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2128006,
+            "summoner_name": "Zer0Monkey#EUW",
+            "name": "Zer0Monkey",
+            "is_leader": true,
+            "updated_at": "2026-11-08T03:20:26.500366+01:00"
+          },
+          {
             "id": 680501,
             "summoner_name": "afll19#EUW",
             "name": "afll19",
             "is_leader": true,
             "updated_at": "2026-11-09T03:05:54.439916+01:00"
-          },
-          {
-            "id": 1477916,
-            "summoner_name": "WiWiWi Cat#Kitty",
-            "name": "LeaUmbreon",
-            "is_leader": true,
-            "updated_at": "2026-11-11T03:08:51.426220+01:00"
           },
           {
             "id": 1593400,
@@ -1965,11 +1965,11 @@
             "updated_at": "2026-11-29T04:39:55.805236+01:00"
           },
           {
-            "id": 2128006,
-            "summoner_name": "Zer0Monkey#EUW",
-            "name": "Zer0Monkey",
+            "id": 1477916,
+            "summoner_name": "WiWiWi Cat#Kitty",
+            "name": "LeaUmbreon",
             "is_leader": true,
-            "updated_at": "2026-11-08T03:20:26.500366+01:00"
+            "updated_at": "2026-11-11T03:08:51.426220+01:00"
           }
         ]
       },
@@ -1993,6 +1993,13 @@
         "team_lineup": [],
         "enemy_lineup": [
           {
+            "id": 2307975,
+            "summoner_name": "BEE Milchreis#161",
+            "name": "Distraught",
+            "is_leader": true,
+            "updated_at": "2026-11-12T21:05:27.330110+01:00"
+          },
+          {
             "id": 1483216,
             "summoner_name": "BEE Rekkitz#VEI",
             "name": "Rekkitz",
@@ -2005,13 +2012,6 @@
             "name": "BEE Law",
             "is_leader": false,
             "updated_at": "2026-09-20T16:23:12.778014+02:00"
-          },
-          {
-            "id": 2307975,
-            "summoner_name": "BEE Milchreis#161",
-            "name": "Distraught",
-            "is_leader": true,
-            "updated_at": "2026-11-12T21:05:27.330110+01:00"
           },
           {
             "id": 2309362,
@@ -2085,11 +2085,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1338009,
-            "summoner_name": "Valcin#EUW",
-            "name": "Decayzx",
+            "id": 2270754,
+            "summoner_name": "jevub#hehe",
+            "name": "jevub le blub",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:28:41.122335+01:00"
+            "updated_at": "2026-11-07T19:28:41.118472+01:00"
           },
           {
             "id": 2267331,
@@ -2099,11 +2099,18 @@
             "updated_at": "2026-11-07T19:28:41.108828+01:00"
           },
           {
-            "id": 2270754,
-            "summoner_name": "jevub#hehe",
-            "name": "jevub le blub",
+            "id": 2327593,
+            "summoner_name": "uvsme#1337",
+            "name": "atakan111",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:28:41.118472+01:00"
+            "updated_at": "2026-11-07T19:28:41.105690+01:00"
+          },
+          {
+            "id": 1338009,
+            "summoner_name": "Valcin#EUW",
+            "name": "Decayzx",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:28:41.122335+01:00"
           },
           {
             "id": 2274522,
@@ -2111,13 +2118,6 @@
             "name": "GIG Funeral",
             "is_leader": true,
             "updated_at": "2026-11-19T03:26:54.835777+01:00"
-          },
-          {
-            "id": 2327593,
-            "summoner_name": "uvsme#1337",
-            "name": "atakan111",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:28:41.105690+01:00"
           }
         ]
       },
@@ -2184,18 +2184,18 @@
             "updated_at": "2026-11-03T03:25:26.867279+01:00"
           },
           {
-            "id": 737869,
-            "summoner_name": "King Baldwin IV#GOD",
-            "name": "BaneSkillix",
-            "is_leader": false,
-            "updated_at": "2026-10-05T04:41:16.701536+02:00"
-          },
-          {
             "id": 1601068,
             "summoner_name": "xKrabby#EUW",
             "name": "xKrabby",
             "is_leader": true,
             "updated_at": "2026-11-09T03:05:51.405027+01:00"
+          },
+          {
+            "id": 737869,
+            "summoner_name": "King Baldwin IV#GOD",
+            "name": "BaneSkillix",
+            "is_leader": false,
+            "updated_at": "2026-10-05T04:41:16.701536+02:00"
           },
           {
             "id": 1934063,
@@ -2269,11 +2269,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 2129078,
-            "summoner_name": "vanilla skai#drug",
-            "name": "skaii",
+            "id": 2259472,
+            "summoner_name": "Kudo#BRO",
+            "name": "Kudowo",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:28:46.460368+01:00"
+            "updated_at": "2026-11-07T19:28:46.450670+01:00"
           },
           {
             "id": 2140658,
@@ -2283,11 +2283,11 @@
             "updated_at": "2026-11-07T19:28:46.457843+01:00"
           },
           {
-            "id": 2259472,
-            "summoner_name": "Kudo#BRO",
-            "name": "Kudowo",
+            "id": 2129078,
+            "summoner_name": "vanilla skai#drug",
+            "name": "skaii",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:28:46.450670+01:00"
+            "updated_at": "2026-11-07T19:28:46.460368+01:00"
           },
           {
             "id": 2329116,
@@ -2361,11 +2361,25 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2329571,
+            "summoner_name": "rwt#EUW",
+            "name": "realrwt",
+            "is_leader": false,
+            "updated_at": "2026-10-04T23:21:31.185638+02:00"
+          },
+          {
             "id": 1855723,
             "summoner_name": "CX Tagents#2480",
             "name": "Tagents",
             "is_leader": false,
             "updated_at": "2026-10-04T23:21:31.192283+02:00"
+          },
+          {
+            "id": 2327598,
+            "summoner_name": "DerMarabu#123",
+            "name": "DerMarabu",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:28:50.573567+01:00"
           },
           {
             "id": 2003025,
@@ -2380,20 +2394,6 @@
             "name": "AdcIsAJoke",
             "is_leader": false,
             "updated_at": "2026-11-07T19:28:50.579853+01:00"
-          },
-          {
-            "id": 2327598,
-            "summoner_name": "DerMarabu#123",
-            "name": "DerMarabu",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:28:50.573567+01:00"
-          },
-          {
-            "id": 2329571,
-            "summoner_name": "rwt#EUW",
-            "name": "realrwt",
-            "is_leader": false,
-            "updated_at": "2026-10-04T23:21:31.185638+02:00"
           }
         ]
       },
@@ -2460,13 +2460,6 @@
             "updated_at": "2026-11-07T19:28:52.692749+01:00"
           },
           {
-            "id": 1869595,
-            "summoner_name": "Undead#Franu",
-            "name": "TiKatiH",
-            "is_leader": false,
-            "updated_at": "2026-09-30T17:51:54.251341+02:00"
-          },
-          {
             "id": 2327446,
             "summoner_name": "Maxulmon#LOL",
             "name": "Maxulmon",
@@ -2479,6 +2472,13 @@
             "name": "Burgerbrater5477",
             "is_leader": false,
             "updated_at": "2026-09-30T17:51:54.239411+02:00"
+          },
+          {
+            "id": 1869595,
+            "summoner_name": "Undead#Franu",
+            "name": "TiKatiH",
+            "is_leader": false,
+            "updated_at": "2026-09-30T17:51:54.251341+02:00"
           },
           {
             "id": 2328895,
@@ -2545,11 +2545,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1711420,
-            "summoner_name": "Zenar#EUWG2",
-            "name": "Zenar",
-            "is_leader": true,
-            "updated_at": "2026-11-09T03:24:47.622848+01:00"
+            "id": 2246880,
+            "summoner_name": "McChicken59#brgr",
+            "name": "etskor",
+            "is_leader": false,
+            "updated_at": "2026-10-13T04:23:40.136729+02:00"
           },
           {
             "id": 2230374,
@@ -2557,13 +2557,6 @@
             "name": "yeahyeah123",
             "is_leader": false,
             "updated_at": "2026-10-13T04:23:40.128700+02:00"
-          },
-          {
-            "id": 2246880,
-            "summoner_name": "McChicken59#brgr",
-            "name": "etskor",
-            "is_leader": false,
-            "updated_at": "2026-10-13T04:23:40.136729+02:00"
           },
           {
             "id": 2297872,
@@ -2578,6 +2571,13 @@
             "name": "U5MKRF88",
             "is_leader": false,
             "updated_at": "2026-10-13T04:23:40.131448+02:00"
+          },
+          {
+            "id": 1711420,
+            "summoner_name": "Zenar#EUWG2",
+            "name": "Zenar",
+            "is_leader": true,
+            "updated_at": "2026-11-09T03:24:47.622848+01:00"
           }
         ]
       },
@@ -2644,11 +2644,11 @@
             "updated_at": "2026-11-17T03:21:00.355740+01:00"
           },
           {
-            "id": 2166030,
-            "summoner_name": "GIG Leon#SXY",
-            "name": "Leon_Gaming9",
-            "is_leader": true,
-            "updated_at": "2026-11-29T08:51:06.072357+01:00"
+            "id": 2330146,
+            "summoner_name": "MissMyMoon#000",
+            "name": "MissmyMoon000",
+            "is_leader": false,
+            "updated_at": "2026-11-23T03:05:32.865752+01:00"
           },
           {
             "id": 2288682,
@@ -2658,18 +2658,18 @@
             "updated_at": "2026-11-17T03:21:00.364610+01:00"
           },
           {
+            "id": 2166030,
+            "summoner_name": "GIG Leon#SXY",
+            "name": "Leon_Gaming9",
+            "is_leader": true,
+            "updated_at": "2026-11-29T17:36:21.706480+01:00"
+          },
+          {
             "id": 2288985,
             "summoner_name": "yoyoyoyoyoyyoyo#YMG",
             "name": "ploppy",
             "is_leader": false,
             "updated_at": "2026-11-17T03:21:00.361570+01:00"
-          },
-          {
-            "id": 2330146,
-            "summoner_name": "MissMyMoon#000",
-            "name": "MissmyMoon000",
-            "is_leader": false,
-            "updated_at": "2026-11-23T03:05:32.865752+01:00"
           }
         ]
       },
@@ -2729,6 +2729,20 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2256384,
+            "summoner_name": "FF Šmøky#FF15",
+            "name": "SmokyAdc",
+            "is_leader": false,
+            "updated_at": "2026-11-17T03:26:37.869858+01:00"
+          },
+          {
+            "id": 2160197,
+            "summoner_name": "Shìzune#Keria",
+            "name": "Shizune",
+            "is_leader": false,
+            "updated_at": "2026-11-17T03:26:37.865548+01:00"
+          },
+          {
             "id": 1825638,
             "summoner_name": "FF Arcanum#MID",
             "name": "LeagueSpieler",
@@ -2748,20 +2762,6 @@
             "name": "MeisterTimo",
             "is_leader": false,
             "updated_at": "2026-11-25T20:06:01.702570+01:00"
-          },
-          {
-            "id": 2160197,
-            "summoner_name": "Shìzune#Keria",
-            "name": "Shizune",
-            "is_leader": false,
-            "updated_at": "2026-11-17T03:26:37.865548+01:00"
-          },
-          {
-            "id": 2256384,
-            "summoner_name": "FF Šmøky#FF15",
-            "name": "SmokyAdc",
-            "is_leader": false,
-            "updated_at": "2026-11-17T03:26:37.869858+01:00"
           }
         ]
       }
@@ -2963,25 +2963,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1595089,
-            "summoner_name": "Threnn#EUW",
-            "name": "Threnn",
-            "is_leader": false,
-            "updated_at": "2026-09-24T15:01:53.029640+02:00"
-          },
-          {
-            "id": 1680156,
-            "summoner_name": "feliax#1337",
-            "name": "feliax",
-            "is_leader": false,
-            "updated_at": "2026-09-24T15:01:53.026850+02:00"
-          },
-          {
-            "id": 1978003,
-            "summoner_name": "Saibot#Echo",
-            "name": "ECF Vessel",
-            "is_leader": false,
-            "updated_at": "2026-09-24T15:01:53.034967+02:00"
+            "id": 2263105,
+            "summoner_name": "ECF FallInSleep#3716",
+            "name": "FallInSleep",
+            "is_leader": true,
+            "updated_at": "2026-11-22T19:20:35.050209+01:00"
           },
           {
             "id": 2050274,
@@ -2991,11 +2977,25 @@
             "updated_at": "2026-11-22T19:20:35.047345+01:00"
           },
           {
-            "id": 2263105,
-            "summoner_name": "ECF FallInSleep#3716",
-            "name": "FallInSleep",
-            "is_leader": true,
-            "updated_at": "2026-11-22T19:20:35.050209+01:00"
+            "id": 1595089,
+            "summoner_name": "Threnn#EUW",
+            "name": "Threnn",
+            "is_leader": false,
+            "updated_at": "2026-09-24T15:01:53.029640+02:00"
+          },
+          {
+            "id": 1978003,
+            "summoner_name": "Saibot#Echo",
+            "name": "ECF Vessel",
+            "is_leader": false,
+            "updated_at": "2026-09-24T15:01:53.034967+02:00"
+          },
+          {
+            "id": 1680156,
+            "summoner_name": "feliax#1337",
+            "name": "feliax",
+            "is_leader": false,
+            "updated_at": "2026-09-24T15:01:53.026850+02:00"
           }
         ]
       },
@@ -3062,11 +3062,11 @@
             "updated_at": "2026-09-28T04:23:38.638928+02:00"
           },
           {
-            "id": 1844125,
-            "summoner_name": "CYB alterschwede#5HEAD",
-            "name": "alterschwede444",
+            "id": 2328295,
+            "summoner_name": "CYB FIREYxz#5HEAD",
+            "name": "FIREYxz",
             "is_leader": false,
-            "updated_at": "2026-10-18T04:38:39.653888+02:00"
+            "updated_at": "2026-09-29T04:22:43.089553+02:00"
           },
           {
             "id": 2000335,
@@ -3083,11 +3083,11 @@
             "updated_at": "2026-09-24T15:01:56.136330+02:00"
           },
           {
-            "id": 2328295,
-            "summoner_name": "CYB FIREYxz#5HEAD",
-            "name": "FIREYxz",
+            "id": 1844125,
+            "summoner_name": "CYB alterschwede#5HEAD",
+            "name": "alterschwede444",
             "is_leader": false,
-            "updated_at": "2026-09-29T04:22:43.089553+02:00"
+            "updated_at": "2026-10-18T04:38:39.653888+02:00"
           }
         ]
       },
@@ -3154,6 +3154,20 @@
             "updated_at": "2026-11-15T20:21:01.574671+01:00"
           },
           {
+            "id": 2320975,
+            "summoner_name": "ORN SkillInIssue#Neko",
+            "name": "Nitroic",
+            "is_leader": false,
+            "updated_at": "2026-11-15T20:21:01.566560+01:00"
+          },
+          {
+            "id": 2247792,
+            "summoner_name": "Bernhard Brauer#069",
+            "name": "Squeepi",
+            "is_leader": false,
+            "updated_at": "2026-09-24T15:01:59.266111+02:00"
+          },
+          {
             "id": 1589683,
             "summoner_name": "LVM Kevidiffel#LVM",
             "name": "Kevidiffel",
@@ -3166,20 +3180,6 @@
             "name": "Anklebruch",
             "is_leader": false,
             "updated_at": "2026-09-24T15:01:59.271536+02:00"
-          },
-          {
-            "id": 2247792,
-            "summoner_name": "Bernhard Brauer#069",
-            "name": "Squeepi",
-            "is_leader": false,
-            "updated_at": "2026-09-24T15:01:59.266111+02:00"
-          },
-          {
-            "id": 2320975,
-            "summoner_name": "ORN SkillInIssue#Neko",
-            "name": "Nitroic",
-            "is_leader": false,
-            "updated_at": "2026-11-15T20:21:01.566560+01:00"
           }
         ]
       },
@@ -3259,18 +3259,18 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1131931,
-            "summoner_name": "HWale We Windows#EUW",
-            "name": "HWale Camperdown-Wal",
-            "is_leader": false,
-            "updated_at": "2026-09-24T15:02:05.489441+02:00"
-          },
-          {
             "id": 1401989,
             "summoner_name": "HWale Finnwal#EUW",
             "name": "HWale Finnwal",
             "is_leader": true,
             "updated_at": "2026-11-17T20:21:11.248419+01:00"
+          },
+          {
+            "id": 1131931,
+            "summoner_name": "HWale We Windows#EUW",
+            "name": "HWale Camperdown-Wal",
+            "is_leader": false,
+            "updated_at": "2026-09-24T15:02:05.489441+02:00"
           },
           {
             "id": 1822810,
@@ -3351,11 +3351,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1866935,
-            "summoner_name": "KekDoubleArf#iwkms",
-            "name": "KuroRinkusu_",
-            "is_leader": false,
-            "updated_at": "2026-09-25T04:22:05.213598+02:00"
+            "id": 2265509,
+            "summoner_name": "Feeex#1904",
+            "name": "GEtreueFelix",
+            "is_leader": true,
+            "updated_at": "2026-11-22T16:06:27.544536+01:00"
           },
           {
             "id": 2235761,
@@ -3365,25 +3365,25 @@
             "updated_at": "2026-09-25T04:22:05.216348+02:00"
           },
           {
-            "id": 2258744,
-            "summoner_name": "Potti#ggwp",
-            "name": "Pottiggwp",
-            "is_leader": true,
-            "updated_at": "2026-11-22T16:06:27.547708+01:00"
-          },
-          {
-            "id": 2265509,
-            "summoner_name": "Feeex#1904",
-            "name": "GEtreueFelix",
-            "is_leader": true,
-            "updated_at": "2026-11-22T16:06:27.544536+01:00"
-          },
-          {
             "id": 2328370,
             "summoner_name": "DanishCappuccino#Food",
             "name": "Blankname",
             "is_leader": false,
             "updated_at": "2026-09-25T04:22:05.207614+02:00"
+          },
+          {
+            "id": 1866935,
+            "summoner_name": "KekDoubleArf#iwkms",
+            "name": "KuroRinkusu_",
+            "is_leader": false,
+            "updated_at": "2026-09-25T04:22:05.213598+02:00"
+          },
+          {
+            "id": 2258744,
+            "summoner_name": "Potti#ggwp",
+            "name": "Pottiggwp",
+            "is_leader": true,
+            "updated_at": "2026-11-22T16:06:27.547708+01:00"
           }
         ]
       },
@@ -3443,11 +3443,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 554131,
-            "summoner_name": "Fabi#wash",
-            "name": "Fritten Fabi",
+            "id": 2300901,
+            "summoner_name": "TPM Snaptic#KUBUŚ",
+            "name": "Snaptic",
             "is_leader": false,
-            "updated_at": "2026-09-24T15:02:10.675653+02:00"
+            "updated_at": "2026-09-24T15:02:10.686407+02:00"
           },
           {
             "id": 1699792,
@@ -3457,11 +3457,11 @@
             "updated_at": "2026-11-24T03:21:44.368128+01:00"
           },
           {
-            "id": 1830558,
-            "summoner_name": "TWTV DerNopi#win",
-            "name": "DerNopi",
+            "id": 554131,
+            "summoner_name": "Fabi#wash",
+            "name": "Fritten Fabi",
             "is_leader": false,
-            "updated_at": "2026-09-24T15:02:10.683796+02:00"
+            "updated_at": "2026-09-24T15:02:10.675653+02:00"
           },
           {
             "id": 2022357,
@@ -3471,11 +3471,11 @@
             "updated_at": "2026-10-26T03:25:05.704283+01:00"
           },
           {
-            "id": 2300901,
-            "summoner_name": "TPM Snaptic#KUBUŚ",
-            "name": "Snaptic",
+            "id": 1830558,
+            "summoner_name": "TWTV DerNopi#win",
+            "name": "DerNopi",
             "is_leader": false,
-            "updated_at": "2026-09-24T15:02:10.686407+02:00"
+            "updated_at": "2026-09-24T15:02:10.683796+02:00"
           }
         ]
       }
@@ -3647,11 +3647,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1344153,
-            "summoner_name": "W Λ V Σ#1337",
-            "name": "_Dani_",
+            "id": 2167504,
+            "summoner_name": "Glurb#EUW",
+            "name": "Glurb",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:31:35.033064+02:00"
+            "updated_at": "2026-11-07T19:24:54.969639+01:00"
           },
           {
             "id": 2013173,
@@ -3668,18 +3668,18 @@
             "updated_at": "2026-09-24T13:31:35.041052+02:00"
           },
           {
+            "id": 1344153,
+            "summoner_name": "W Λ V Σ#1337",
+            "name": "_Dani_",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:31:35.033064+02:00"
+          },
+          {
             "id": 2099870,
             "summoner_name": "Bastel24#EUW",
             "name": "Bastel24",
             "is_leader": false,
             "updated_at": "2026-09-24T13:31:35.037453+02:00"
-          },
-          {
-            "id": 2167504,
-            "summoner_name": "Glurb#EUW",
-            "name": "Glurb",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:24:54.969639+01:00"
           }
         ]
       },
@@ -3739,20 +3739,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1510967,
-            "summoner_name": "Eren#CHNQ",
-            "name": "Schniggelaus",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:20:57.186544+01:00"
-          },
-          {
-            "id": 1514792,
-            "summoner_name": "Mads#rain",
-            "name": "Madsife",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:20:57.192155+01:00"
-          },
-          {
             "id": 1515809,
             "summoner_name": "Blump#FISH",
             "name": "GGUS CptMorgan",
@@ -3767,11 +3753,25 @@
             "updated_at": "2026-11-23T22:36:03.844019+01:00"
           },
           {
+            "id": 1514792,
+            "summoner_name": "Mads#rain",
+            "name": "Madsife",
+            "is_leader": false,
+            "updated_at": "2026-11-23T13:20:57.192155+01:00"
+          },
+          {
             "id": 2241267,
             "summoner_name": "Eren#MlD",
             "name": "Geliog",
             "is_leader": false,
             "updated_at": "2026-11-23T13:20:57.189344+01:00"
+          },
+          {
+            "id": 1510967,
+            "summoner_name": "Eren#CHNQ",
+            "name": "Schniggelaus",
+            "is_leader": false,
+            "updated_at": "2026-11-23T13:20:57.186544+01:00"
           }
         ]
       },
@@ -3845,18 +3845,18 @@
             "updated_at": "2026-09-24T13:35:29.548323+02:00"
           },
           {
-            "id": 2309849,
-            "summoner_name": "SopeLLanez#Bruh",
-            "name": "SopeLLanez",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:35:29.569261+02:00"
-          },
-          {
             "id": 2326215,
             "summoner_name": "RedBullSugarFree#4961",
             "name": "KinnCano",
             "is_leader": false,
             "updated_at": "2026-09-24T13:35:29.558117+02:00"
+          },
+          {
+            "id": 2309849,
+            "summoner_name": "SopeLLanez#Bruh",
+            "name": "SopeLLanez",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:35:29.569261+02:00"
           },
           {
             "id": 2328605,
@@ -3979,13 +3979,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1500959,
-            "summoner_name": "DerWassermann#EUW",
-            "name": "DerWassermann",
-            "is_leader": false,
-            "updated_at": "2026-09-24T14:27:19.541937+02:00"
-          },
-          {
             "id": 1711364,
             "summoner_name": "zAgOn#EUW",
             "name": "zagon",
@@ -3993,11 +3986,11 @@
             "updated_at": "2026-09-24T14:27:19.539437+02:00"
           },
           {
-            "id": 1852125,
-            "summoner_name": "zAgOn#cutie",
-            "name": "Luthen",
+            "id": 2121894,
+            "summoner_name": "zAgOn#goat",
+            "name": "Fubs",
             "is_leader": false,
-            "updated_at": "2026-10-10T23:51:24.741505+02:00"
+            "updated_at": "2026-10-09T17:51:43.516677+02:00"
           },
           {
             "id": 1883067,
@@ -4007,11 +4000,18 @@
             "updated_at": "2026-09-29T16:51:33.452014+02:00"
           },
           {
-            "id": 2121894,
-            "summoner_name": "zAgOn#goat",
-            "name": "Fubs",
+            "id": 1852125,
+            "summoner_name": "zAgOn#cutie",
+            "name": "Luthen",
             "is_leader": false,
-            "updated_at": "2026-10-09T17:51:43.516677+02:00"
+            "updated_at": "2026-10-10T23:51:24.741505+02:00"
+          },
+          {
+            "id": 1500959,
+            "summoner_name": "DerWassermann#EUW",
+            "name": "DerWassermann",
+            "is_leader": false,
+            "updated_at": "2026-09-24T14:27:19.541937+02:00"
           }
         ]
       },
@@ -4071,11 +4071,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1566830,
-            "summoner_name": "FiZZi#245",
-            "name": "FIZZi",
+            "id": 2075938,
+            "summoner_name": "TFT Emperor#dia2",
+            "name": "emperortop",
             "is_leader": true,
-            "updated_at": "2026-11-29T08:50:25.592802+01:00"
+            "updated_at": "2026-11-29T17:35:38.075792+01:00"
           },
           {
             "id": 1594981,
@@ -4085,18 +4085,11 @@
             "updated_at": "2026-11-28T07:05:21.314324+01:00"
           },
           {
-            "id": 1963999,
-            "summoner_name": "Iggi#JGL",
-            "name": "Blacky2802",
+            "id": 1566830,
+            "summoner_name": "FiZZi#245",
+            "name": "FIZZi",
             "is_leader": true,
-            "updated_at": "2026-11-23T17:51:46.917739+01:00"
-          },
-          {
-            "id": 2075938,
-            "summoner_name": "TFT Emperor#dia2",
-            "name": "emperortop",
-            "is_leader": true,
-            "updated_at": "2026-11-29T08:50:25.597859+01:00"
+            "updated_at": "2026-11-29T17:35:38.070795+01:00"
           },
           {
             "id": 2330074,
@@ -4104,6 +4097,13 @@
             "name": "Scenariooo",
             "is_leader": true,
             "updated_at": "2026-11-23T17:51:46.892990+01:00"
+          },
+          {
+            "id": 1963999,
+            "summoner_name": "Iggi#JGL",
+            "name": "IGGIEUW",
+            "is_leader": true,
+            "updated_at": "2026-11-29T16:35:40.572259+01:00"
           }
         ]
       },
@@ -4338,20 +4338,6 @@
             "updated_at": "2026-11-22T19:36:22.198129+01:00"
           },
           {
-            "id": 1655386,
-            "summoner_name": "Insomnia#FFF",
-            "name": "derGauckler",
-            "is_leader": true,
-            "updated_at": "2026-11-22T19:36:22.195760+01:00"
-          },
-          {
-            "id": 1724700,
-            "summoner_name": "FF ScaryMonsters#EUW",
-            "name": "KONO DIO DA",
-            "is_leader": false,
-            "updated_at": "2026-09-25T04:06:28.863406+02:00"
-          },
-          {
             "id": 1732432,
             "summoner_name": "Hori#CRL",
             "name": "Thano",
@@ -4364,6 +4350,20 @@
             "name": "Vendigon",
             "is_leader": true,
             "updated_at": "2026-11-22T19:36:22.200772+01:00"
+          },
+          {
+            "id": 1655386,
+            "summoner_name": "Insomnia#FFF",
+            "name": "derGauckler",
+            "is_leader": true,
+            "updated_at": "2026-11-22T19:36:22.195760+01:00"
+          },
+          {
+            "id": 1724700,
+            "summoner_name": "FF ScaryMonsters#EUW",
+            "name": "KONO DIO DA",
+            "is_leader": false,
+            "updated_at": "2026-09-25T04:06:28.863406+02:00"
           }
         ]
       },
@@ -4430,6 +4430,13 @@
             "updated_at": "2026-09-25T04:09:35.450371+02:00"
           },
           {
+            "id": 2329417,
+            "summoner_name": "DerVakuumierer#0Luft",
+            "name": "Arturik",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:30:00.373602+02:00"
+          },
+          {
             "id": 2303179,
             "summoner_name": "MorsPugnator#Death",
             "name": "MorsPugnator",
@@ -4449,13 +4456,6 @@
             "name": "lunios",
             "is_leader": true,
             "updated_at": "2026-11-15T19:21:29.086013+01:00"
-          },
-          {
-            "id": 2329417,
-            "summoner_name": "DerVakuumierer#0Luft",
-            "name": "Arturik",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:30:00.373602+02:00"
           }
         ]
       },
@@ -4515,18 +4515,18 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2320228,
+            "summoner_name": "SDY#EUW",
+            "name": "SDY",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:29:48.932002+02:00"
+          },
+          {
             "id": 1511975,
             "summoner_name": "ShinyQB#035",
             "name": "Shiny QB",
             "is_leader": true,
             "updated_at": "2026-11-19T03:24:27.360757+01:00"
-          },
-          {
-            "id": 1667642,
-            "summoner_name": "WampenmannGragas#163",
-            "name": "WampenmannGragas",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:29:48.919743+02:00"
           },
           {
             "id": 2090130,
@@ -4543,11 +4543,11 @@
             "updated_at": "2026-11-09T03:25:42.190383+01:00"
           },
           {
-            "id": 2320228,
-            "summoner_name": "SDY#EUW",
-            "name": "SDY",
+            "id": 1667642,
+            "summoner_name": "WampenmannGragas#163",
+            "name": "WampenmannGragas",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:29:48.932002+02:00"
+            "updated_at": "2026-09-24T13:29:48.919743+02:00"
           }
         ]
       },
@@ -4607,11 +4607,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1396796,
-            "summoner_name": "JamesLP123#EUW",
-            "name": "sigma_banana",
+            "id": 2329025,
+            "summoner_name": "Unstablecat#meow",
+            "name": "Piffelpaff",
             "is_leader": false,
-            "updated_at": "2026-11-12T16:23:26.765489+01:00"
+            "updated_at": "2026-10-11T20:06:50.607384+02:00"
           },
           {
             "id": 1552934,
@@ -4619,6 +4619,13 @@
             "name": "Luggi mit Muggi the real",
             "is_leader": false,
             "updated_at": "2026-09-19T16:16:03.714183+02:00"
+          },
+          {
+            "id": 1396796,
+            "summoner_name": "JamesLP123#EUW",
+            "name": "sigma_banana",
+            "is_leader": false,
+            "updated_at": "2026-11-12T16:23:26.765489+01:00"
           },
           {
             "id": 2329022,
@@ -4633,13 +4640,6 @@
             "name": "Mehlsack1",
             "is_leader": false,
             "updated_at": "2026-09-19T16:16:03.717439+02:00"
-          },
-          {
-            "id": 2329025,
-            "summoner_name": "Unstablecat#meow",
-            "name": "Piffelpaff",
-            "is_leader": false,
-            "updated_at": "2026-10-11T20:06:50.607384+02:00"
           }
         ]
       },
@@ -4699,11 +4699,18 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1919326,
-            "summoner_name": "Maname#YOAST",
-            "name": "shinyx33",
+            "id": 2310278,
+            "summoner_name": "Avonknox#EUV",
+            "name": "Avonox",
             "is_leader": true,
-            "updated_at": "2026-11-08T03:20:32.420531+01:00"
+            "updated_at": "2026-11-08T03:20:32.424625+01:00"
+          },
+          {
+            "id": 2325703,
+            "summoner_name": "COENING#DNZ",
+            "name": "COENING",
+            "is_leader": true,
+            "updated_at": "2026-11-08T03:20:32.417491+01:00"
           },
           {
             "id": 2308847,
@@ -4720,18 +4727,11 @@
             "updated_at": "2026-09-19T14:04:30.375434+02:00"
           },
           {
-            "id": 2310278,
-            "summoner_name": "Avonknox#EUV",
-            "name": "Avonox",
+            "id": 1919326,
+            "summoner_name": "Maname#YOAST",
+            "name": "shinyx33",
             "is_leader": true,
-            "updated_at": "2026-11-08T03:20:32.424625+01:00"
-          },
-          {
-            "id": 2325703,
-            "summoner_name": "COENING#DNZ",
-            "name": "COENING",
-            "is_leader": true,
-            "updated_at": "2026-11-08T03:20:32.417491+01:00"
+            "updated_at": "2026-11-08T03:20:32.420531+01:00"
           }
         ]
       },
@@ -4798,18 +4798,11 @@
             "updated_at": "2026-11-15T19:06:54.431292+01:00"
           },
           {
-            "id": 2059058,
-            "summoner_name": "Victor Boniface#EUW",
-            "name": "Victor Boniface",
-            "is_leader": false,
-            "updated_at": "2026-11-29T04:52:56.289164+01:00"
-          },
-          {
-            "id": 2277777,
-            "summoner_name": "DaMuuuushroom#EUW",
-            "name": "OG.Mushroom",
+            "id": 2320136,
+            "summoner_name": "Zimtgeneral#EUW",
+            "name": "Zimtgeneral",
             "is_leader": true,
-            "updated_at": "2026-11-15T19:06:54.428181+01:00"
+            "updated_at": "2026-11-15T19:06:54.434042+01:00"
           },
           {
             "id": 2284560,
@@ -4819,11 +4812,18 @@
             "updated_at": "2026-09-24T14:29:52.134320+02:00"
           },
           {
-            "id": 2320136,
-            "summoner_name": "Zimtgeneral#EUW",
-            "name": "Zimtgeneral",
+            "id": 2277777,
+            "summoner_name": "DaMuuuushroom#EUW",
+            "name": "OG.Mushroom",
             "is_leader": true,
-            "updated_at": "2026-11-15T19:06:54.434042+01:00"
+            "updated_at": "2026-11-15T19:06:54.428181+01:00"
+          },
+          {
+            "id": 2059058,
+            "summoner_name": "Victor Boniface#EUW",
+            "name": "Victor Boniface",
+            "is_leader": false,
+            "updated_at": "2026-11-29T04:52:56.289164+01:00"
           }
         ]
       },
@@ -5048,6 +5048,20 @@
             "updated_at": "2026-09-25T04:07:12.230063+02:00"
           },
           {
+            "id": 2304935,
+            "summoner_name": "GOT ReD StaR#000",
+            "name": "ReD StaR",
+            "is_leader": true,
+            "updated_at": "2026-11-29T03:07:59.510906+01:00"
+          },
+          {
+            "id": 2275820,
+            "summoner_name": "GOT Saint#AngeI",
+            "name": "GOT Saint",
+            "is_leader": false,
+            "updated_at": "2026-09-25T04:07:12.239068+02:00"
+          },
+          {
             "id": 1598074,
             "summoner_name": "GOT Baazuka#EUW",
             "name": "Baazuka",
@@ -5060,20 +5074,6 @@
             "name": "GOT Flippo",
             "is_leader": false,
             "updated_at": "2026-09-25T04:07:12.236150+02:00"
-          },
-          {
-            "id": 2275820,
-            "summoner_name": "GOT Saint#AngeI",
-            "name": "GOT Saint",
-            "is_leader": false,
-            "updated_at": "2026-09-25T04:07:12.239068+02:00"
-          },
-          {
-            "id": 2304935,
-            "summoner_name": "GOT ReD StaR#000",
-            "name": "ReD StaR",
-            "is_leader": true,
-            "updated_at": "2026-11-29T03:07:59.510906+01:00"
           }
         ]
       },
@@ -5133,18 +5133,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1507031,
-            "summoner_name": "DRR Mavericks#DRR",
-            "name": "DRR Mavericks",
+            "id": 2289634,
+            "summoner_name": "Have a bad time#Top",
+            "name": "Have a bad time",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:20:15.388909+01:00"
-          },
-          {
-            "id": 1675792,
-            "summoner_name": "Have fun every1#EUW",
-            "name": "BigDaniel",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:28:34.600275+02:00"
+            "updated_at": "2026-09-24T13:28:34.611468+02:00"
           },
           {
             "id": 2148450,
@@ -5161,11 +5154,18 @@
             "updated_at": "2026-09-24T13:28:34.608684+02:00"
           },
           {
-            "id": 2289634,
-            "summoner_name": "Have a bad time#Top",
-            "name": "Have a bad time",
+            "id": 1675792,
+            "summoner_name": "Have fun every1#EUW",
+            "name": "BigDaniel",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:28:34.611468+02:00"
+            "updated_at": "2026-09-24T13:28:34.600275+02:00"
+          },
+          {
+            "id": 1507031,
+            "summoner_name": "DRR Mavericks#DRR",
+            "name": "DRR Mavericks",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:20:15.388909+01:00"
           }
         ]
       },
@@ -5232,18 +5232,18 @@
             "updated_at": "2026-11-29T04:56:26.562996+01:00"
           },
           {
+            "id": 2111026,
+            "summoner_name": "GVEIncarnag3#GEO",
+            "name": "J4an",
+            "is_leader": false,
+            "updated_at": "2026-09-24T14:30:39.602654+02:00"
+          },
+          {
             "id": 1659154,
             "summoner_name": "GVE JKFNOZHONYAS#6767",
             "name": "Kimaenoii",
             "is_leader": false,
             "updated_at": "2026-09-24T14:30:39.610924+02:00"
-          },
-          {
-            "id": 1770298,
-            "summoner_name": "GVE Milchmann#Milk",
-            "name": "Techbengel",
-            "is_leader": true,
-            "updated_at": "2026-11-12T03:08:26.430832+01:00"
           },
           {
             "id": 1885624,
@@ -5253,11 +5253,11 @@
             "updated_at": "2026-11-13T03:08:40.044330+01:00"
           },
           {
-            "id": 2111026,
-            "summoner_name": "GVEIncarnag3#GEO",
-            "name": "J4an",
-            "is_leader": false,
-            "updated_at": "2026-09-24T14:30:39.602654+02:00"
+            "id": 1770298,
+            "summoner_name": "GVE Milchmann#Milk",
+            "name": "Techbengel",
+            "is_leader": true,
+            "updated_at": "2026-11-12T03:08:26.430832+01:00"
           }
         ]
       },
@@ -5317,11 +5317,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 2080346,
-            "summoner_name": "Chinese Kanavi#Chen",
-            "name": "xiaochen",
+            "id": 2287114,
+            "summoner_name": "WiuWiu#7567",
+            "name": "WiuWiu",
             "is_leader": false,
-            "updated_at": "2026-11-01T17:35:42.099835+01:00"
+            "updated_at": "2026-11-23T03:41:34.426558+01:00"
           },
           {
             "id": 2263372,
@@ -5329,13 +5329,6 @@
             "name": "BOEBT",
             "is_leader": false,
             "updated_at": "2026-09-19T15:10:16.050493+02:00"
-          },
-          {
-            "id": 2287114,
-            "summoner_name": "WiuWiu#7567",
-            "name": "WiuWiu",
-            "is_leader": false,
-            "updated_at": "2026-11-23T03:41:34.426558+01:00"
           },
           {
             "id": 2316467,
@@ -5350,6 +5343,13 @@
             "name": "SrKrAmP99",
             "is_leader": true,
             "updated_at": "2026-11-23T03:09:48.300677+01:00"
+          },
+          {
+            "id": 2080346,
+            "summoner_name": "Chinese Kanavi#Chen",
+            "name": "xiaochen",
+            "is_leader": false,
+            "updated_at": "2026-11-01T17:35:42.099835+01:00"
           }
         ]
       },
@@ -5409,11 +5409,25 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2319651,
+            "summoner_name": "Heißer Hirsch#오해원",
+            "name": "Hirsch187",
+            "is_leader": true,
+            "updated_at": "2026-11-19T20:06:09.513697+01:00"
+          },
+          {
             "id": 1545740,
             "summoner_name": "Dead Frequency#666",
             "name": "Jhin Tonic IV",
             "is_leader": true,
             "updated_at": "2026-11-19T20:06:09.516373+01:00"
+          },
+          {
+            "id": 2315026,
+            "summoner_name": "Eternal Water#Water",
+            "name": "Eternal Water",
+            "is_leader": true,
+            "updated_at": "2026-11-19T20:06:09.519068+01:00"
           },
           {
             "id": 1927347,
@@ -5428,20 +5442,6 @@
             "name": "xZynZo",
             "is_leader": true,
             "updated_at": "2026-11-19T20:06:09.521595+01:00"
-          },
-          {
-            "id": 2315026,
-            "summoner_name": "Eternal Water#Water",
-            "name": "Eternal Water",
-            "is_leader": true,
-            "updated_at": "2026-11-19T20:06:09.519068+01:00"
-          },
-          {
-            "id": 2319651,
-            "summoner_name": "Heißer Hirsch#오해원",
-            "name": "Hirsch187",
-            "is_leader": true,
-            "updated_at": "2026-11-19T20:06:09.513697+01:00"
           }
         ]
       },
@@ -5501,6 +5501,20 @@
         ],
         "enemy_lineup": [
           {
+            "id": 1894851,
+            "summoner_name": "Der Händler#EUW",
+            "name": "TheGamername",
+            "is_leader": true,
+            "updated_at": "2026-11-12T03:26:48.093291+01:00"
+          },
+          {
+            "id": 1506407,
+            "summoner_name": "LittleP#EUW",
+            "name": "LittleP21",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:28:37.750794+02:00"
+          },
+          {
             "id": 701817,
             "summoner_name": "flyingKnie#BGG",
             "name": "flyingKnie",
@@ -5513,20 +5527,6 @@
             "name": "destiiny0",
             "is_leader": true,
             "updated_at": "2026-11-12T03:26:48.087158+01:00"
-          },
-          {
-            "id": 1506407,
-            "summoner_name": "LittleP#EUW",
-            "name": "LittleP21",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:28:37.750794+02:00"
-          },
-          {
-            "id": 1894851,
-            "summoner_name": "Der Händler#EUW",
-            "name": "TheGamername",
-            "is_leader": true,
-            "updated_at": "2026-11-12T03:26:48.093291+01:00"
           },
           {
             "id": 2307325,
@@ -5593,6 +5593,13 @@
         ],
         "enemy_lineup": [
           {
+            "id": 1754340,
+            "summoner_name": "Nel#Akali",
+            "name": "Nel-chan",
+            "is_leader": false,
+            "updated_at": "2026-11-23T03:39:50.323475+01:00"
+          },
+          {
             "id": 672805,
             "summoner_name": "TwiLight#1337",
             "name": "LuLzZ",
@@ -5600,11 +5607,11 @@
             "updated_at": "2026-11-23T03:39:50.317484+01:00"
           },
           {
-            "id": 1754340,
-            "summoner_name": "Nel#Akali",
-            "name": "Nel-chan",
-            "is_leader": false,
-            "updated_at": "2026-11-23T03:39:50.323475+01:00"
+            "id": 2277126,
+            "summoner_name": "Cali go brrr#LUMI",
+            "name": "Calindroxx",
+            "is_leader": true,
+            "updated_at": "2026-11-29T04:54:15.224067+01:00"
           },
           {
             "id": 1849181,
@@ -5619,13 +5626,6 @@
             "name": "indest 7",
             "is_leader": false,
             "updated_at": "2026-11-23T03:39:50.312265+01:00"
-          },
-          {
-            "id": 2277126,
-            "summoner_name": "Cali go brrr#LUMI",
-            "name": "Calindroxx",
-            "is_leader": true,
-            "updated_at": "2026-11-29T04:54:15.224067+01:00"
           }
         ]
       }
@@ -5783,6 +5783,13 @@
         ],
         "enemy_lineup": [
           {
+            "id": 1475972,
+            "summoner_name": "RDC LueDDy#RDC",
+            "name": "LueDDy96",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:26:02.588442+01:00"
+          },
+          {
             "id": 1388102,
             "summoner_name": "RDC TheCaptainZ#GOST",
             "name": "TheCaptainZ",
@@ -5790,11 +5797,11 @@
             "updated_at": "2026-11-29T04:52:12.686119+01:00"
           },
           {
-            "id": 1475972,
-            "summoner_name": "RDC LueDDy#RDC",
-            "name": "LueDDy96",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:26:02.588442+01:00"
+            "id": 2078282,
+            "summoner_name": "RDC koji#4181",
+            "name": "zkojiii",
+            "is_leader": true,
+            "updated_at": "2026-11-08T03:08:24.442871+01:00"
           },
           {
             "id": 1598005,
@@ -5809,13 +5816,6 @@
             "name": "AivinAhri",
             "is_leader": false,
             "updated_at": "2026-11-07T19:26:02.591155+01:00"
-          },
-          {
-            "id": 2078282,
-            "summoner_name": "RDC koji#4181",
-            "name": "zkojiii",
-            "is_leader": true,
-            "updated_at": "2026-11-08T03:08:24.442871+01:00"
           }
         ]
       },
@@ -5875,18 +5875,18 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1012085,
-            "summoner_name": "Shiekåh#Skint",
-            "name": "3ID Shiekah",
-            "is_leader": false,
-            "updated_at": "2026-11-21T03:24:13.800949+01:00"
-          },
-          {
             "id": 1621358,
             "summoner_name": "Hanneby#Liebe",
             "name": "Hanneby",
             "is_leader": true,
             "updated_at": "2026-11-15T20:21:17.735884+01:00"
+          },
+          {
+            "id": 1012085,
+            "summoner_name": "Shiekåh#Skint",
+            "name": "3ID Shiekah",
+            "is_leader": false,
+            "updated_at": "2026-11-21T03:24:13.800949+01:00"
           },
           {
             "id": 2088438,
@@ -5974,6 +5974,20 @@
             "updated_at": "2026-11-10T03:06:17.720101+01:00"
           },
           {
+            "id": 2282001,
+            "summoner_name": "LA blue#Boo",
+            "name": "BO blue",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:15:44.662411+02:00"
+          },
+          {
+            "id": 2242353,
+            "summoner_name": "LA Vaelix#000",
+            "name": "Vaelix",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:15:44.665611+02:00"
+          },
+          {
             "id": 1868603,
             "summoner_name": "LA feROMANcy#PAW",
             "name": "Always miss hook",
@@ -5986,20 +6000,6 @@
             "name": "Phyynix",
             "is_leader": true,
             "updated_at": "2026-11-10T03:22:20.260251+01:00"
-          },
-          {
-            "id": 2242353,
-            "summoner_name": "LA Vaelix#000",
-            "name": "Vaelix",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:15:44.665611+02:00"
-          },
-          {
-            "id": 2282001,
-            "summoner_name": "LA blue#Boo",
-            "name": "BO blue",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:15:44.662411+02:00"
           }
         ]
       },
@@ -6059,13 +6059,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1896251,
-            "summoner_name": "RonnDawg#Franz",
-            "name": "R0nnDawg",
-            "is_leader": true,
-            "updated_at": "2026-11-07T19:51:31.145781+01:00"
-          },
-          {
             "id": 2016833,
             "summoner_name": "SnoVoX#EUW",
             "name": "SnoVoX",
@@ -6073,11 +6066,11 @@
             "updated_at": "2026-09-24T13:15:35.403258+02:00"
           },
           {
-            "id": 2022421,
-            "summoner_name": "BlnkyRandy#42069",
-            "name": "BlnkyRandy",
+            "id": 2327074,
+            "summoner_name": "Bladesoul#EUW",
+            "name": "Bladesoul",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:15:35.399283+02:00"
+            "updated_at": "2026-09-24T13:15:35.388615+02:00"
           },
           {
             "id": 2319412,
@@ -6087,11 +6080,18 @@
             "updated_at": "2026-09-24T13:15:35.385138+02:00"
           },
           {
-            "id": 2327074,
-            "summoner_name": "Bladesoul#EUW",
-            "name": "Bladesoul",
+            "id": 2022421,
+            "summoner_name": "BlnkyRandy#42069",
+            "name": "BlnkyRandy",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:15:35.388615+02:00"
+            "updated_at": "2026-09-24T13:15:35.399283+02:00"
+          },
+          {
+            "id": 1896251,
+            "summoner_name": "RonnDawg#Franz",
+            "name": "R0nnDawg",
+            "is_leader": true,
+            "updated_at": "2026-11-07T19:51:31.145781+01:00"
           }
         ]
       },
@@ -6151,11 +6151,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1018463,
-            "summoner_name": "Lönni#SKIM",
-            "name": "Odinman",
+            "id": 1458703,
+            "summoner_name": "Daddy Driveby#EUW",
+            "name": "Daddy Driveby",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:26:11.046090+01:00"
+            "updated_at": "2026-11-07T19:26:11.038630+01:00"
           },
           {
             "id": 1296051,
@@ -6165,11 +6165,11 @@
             "updated_at": "2026-11-07T19:26:11.049223+01:00"
           },
           {
-            "id": 1458703,
-            "summoner_name": "Daddy Driveby#EUW",
-            "name": "Daddy Driveby",
+            "id": 2279418,
+            "summoner_name": "GG RemoveJungle#JGL",
+            "name": "RemoveJunglePls",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:26:11.038630+01:00"
+            "updated_at": "2026-11-07T19:26:11.043663+01:00"
           },
           {
             "id": 2278430,
@@ -6179,11 +6179,11 @@
             "updated_at": "2026-11-07T19:26:11.041243+01:00"
           },
           {
-            "id": 2279418,
-            "summoner_name": "GG RemoveJungle#JGL",
-            "name": "RemoveJunglePls",
+            "id": 1018463,
+            "summoner_name": "Lönni#SKIM",
+            "name": "Odinman",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:26:11.043663+01:00"
+            "updated_at": "2026-11-07T19:26:11.046090+01:00"
           }
         ]
       },
@@ -6243,18 +6243,18 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2277541,
+            "summoner_name": "Thomas#PRO1",
+            "name": "Thomas1987",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:16:00.055675+02:00"
+          },
+          {
             "id": 825065,
             "summoner_name": "fe3008#EUW",
             "name": "Fe3008",
             "is_leader": false,
             "updated_at": "2026-09-24T13:16:00.059994+02:00"
-          },
-          {
-            "id": 1237843,
-            "summoner_name": "AffeGiraffe#69420",
-            "name": "Fistan",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:16:00.063481+02:00"
           },
           {
             "id": 2275378,
@@ -6264,11 +6264,11 @@
             "updated_at": "2026-11-08T17:06:35.244564+01:00"
           },
           {
-            "id": 2277541,
-            "summoner_name": "Thomas#PRO1",
-            "name": "Thomas1987",
+            "id": 1237843,
+            "summoner_name": "AffeGiraffe#69420",
+            "name": "Fistan",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:16:00.055675+02:00"
+            "updated_at": "2026-09-24T13:16:00.063481+02:00"
           },
           {
             "id": 2325336,
@@ -6422,7 +6422,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212473.jpg?1777401024",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212473",
-      "updated_at": "2026-11-29T08:51:04.047657+01:00"
+      "updated_at": "2026-11-29T17:36:19.759016+01:00"
     },
     "matches": [
       {
@@ -6488,13 +6488,6 @@
             "updated_at": "2026-11-07T19:27:45.953526+01:00"
           },
           {
-            "id": 2087706,
-            "summoner_name": "DnD JFK#EUW",
-            "name": "JFKK",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:27:45.948143+01:00"
-          },
-          {
             "id": 2112662,
             "summoner_name": "DnD MisterRaffa#EUW",
             "name": "MisterRaffa",
@@ -6502,18 +6495,25 @@
             "updated_at": "2026-11-07T19:27:45.950804+01:00"
           },
           {
-            "id": 2112670,
-            "summoner_name": "DnD Marzo#EUW",
-            "name": "Maarzo",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:27:45.945318+01:00"
-          },
-          {
             "id": 2330008,
             "summoner_name": "YourDeath#12345",
             "name": "YourDeath",
             "is_leader": false,
             "updated_at": "2026-11-07T19:27:45.956523+01:00"
+          },
+          {
+            "id": 2087706,
+            "summoner_name": "DnD JFK#EUW",
+            "name": "JFKK",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:27:45.948143+01:00"
+          },
+          {
+            "id": 2112670,
+            "summoner_name": "DnD Marzo#EUW",
+            "name": "Maarzo",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:27:45.945318+01:00"
           }
         ]
       },
@@ -6573,18 +6573,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1520153,
-            "summoner_name": "Grommonon#EUW",
-            "name": "Grommonon",
+            "id": 2122050,
+            "summoner_name": "Forget Me Now#TBOI",
+            "name": "Elegyy",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:21:13.835523+02:00"
-          },
-          {
-            "id": 1698328,
-            "summoner_name": "Simon603603#EUW",
-            "name": "Simon6036",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:21:13.814602+02:00"
+            "updated_at": "2026-11-07T19:27:48.051130+01:00"
           },
           {
             "id": 1923083,
@@ -6594,11 +6587,18 @@
             "updated_at": "2026-11-07T19:27:48.058415+01:00"
           },
           {
-            "id": 2122050,
-            "summoner_name": "Forget Me Now#TBOI",
-            "name": "Elegyy",
+            "id": 1698328,
+            "summoner_name": "Simon603603#EUW",
+            "name": "Simon6036",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:27:48.051130+01:00"
+            "updated_at": "2026-09-24T13:21:13.814602+02:00"
+          },
+          {
+            "id": 1520153,
+            "summoner_name": "Grommonon#EUW",
+            "name": "Grommonon",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:21:13.835523+02:00"
           },
           {
             "id": 2308123,
@@ -6618,7 +6618,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170184",
-        "updated_at": "2026-11-29T08:51:19.376197+01:00",
+        "updated_at": "2026-11-29T17:36:35.002566+01:00",
         "enemy_team": {
           "id": 212417,
           "name": "Elektrolyse &amp; Söhne",
@@ -6672,11 +6672,11 @@
             "updated_at": "2026-11-29T07:05:32.204413+01:00"
           },
           {
-            "id": 1249819,
-            "summoner_name": "GG Mane#EUW",
-            "name": "RG Mane",
+            "id": 2194727,
+            "summoner_name": "Blue Ninja#EUW",
+            "name": "BlueNinja",
             "is_leader": false,
-            "updated_at": "2026-11-29T07:05:32.218514+01:00"
+            "updated_at": "2026-11-29T07:05:32.210075+01:00"
           },
           {
             "id": 1504787,
@@ -6693,11 +6693,11 @@
             "updated_at": "2026-11-29T07:05:32.207201+01:00"
           },
           {
-            "id": 2194727,
-            "summoner_name": "Blue Ninja#EUW",
-            "name": "BlueNinja",
+            "id": 1249819,
+            "summoner_name": "GG Mane#EUW",
+            "name": "RG Mane",
             "is_leader": false,
-            "updated_at": "2026-11-29T07:05:32.210075+01:00"
+            "updated_at": "2026-11-29T07:05:32.218514+01:00"
           }
         ]
       },
@@ -6757,6 +6757,27 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2284583,
+            "summoner_name": "Rohrzangen Rudi#Zwick",
+            "name": "Metanoss",
+            "is_leader": false,
+            "updated_at": "2026-09-25T04:08:14.786550+02:00"
+          },
+          {
+            "id": 2022761,
+            "summoner_name": "Monarch#102",
+            "name": "CyanMonarch",
+            "is_leader": false,
+            "updated_at": "2026-09-25T04:08:14.775948+02:00"
+          },
+          {
+            "id": 2316496,
+            "summoner_name": " habs geschrutet#EUW",
+            "name": "Habs geschrutet",
+            "is_leader": false,
+            "updated_at": "2026-09-25T04:08:14.781246+02:00"
+          },
+          {
             "id": 1687768,
             "summoner_name": "Savuri#001",
             "name": "Savuri",
@@ -6769,27 +6790,6 @@
             "name": "YXNAZ",
             "is_leader": false,
             "updated_at": "2026-09-25T04:08:14.778650+02:00"
-          },
-          {
-            "id": 2022761,
-            "summoner_name": "Monarch#102",
-            "name": "CyanMonarch",
-            "is_leader": false,
-            "updated_at": "2026-09-25T04:08:14.775948+02:00"
-          },
-          {
-            "id": 2284583,
-            "summoner_name": "Rohrzangen Rudi#Zwick",
-            "name": "Metanoss",
-            "is_leader": false,
-            "updated_at": "2026-09-25T04:08:14.786550+02:00"
-          },
-          {
-            "id": 2316496,
-            "summoner_name": " habs geschrutet#EUW",
-            "name": "Habs geschrutet",
-            "is_leader": false,
-            "updated_at": "2026-09-25T04:08:14.781246+02:00"
           }
         ]
       },
@@ -6856,11 +6856,11 @@
             "updated_at": "2026-11-29T07:05:32.204413+01:00"
           },
           {
-            "id": 1249819,
-            "summoner_name": "GG Mane#EUW",
-            "name": "RG Mane",
+            "id": 2194727,
+            "summoner_name": "Blue Ninja#EUW",
+            "name": "BlueNinja",
             "is_leader": false,
-            "updated_at": "2026-11-29T07:05:32.218514+01:00"
+            "updated_at": "2026-11-29T07:05:32.210075+01:00"
           },
           {
             "id": 1504787,
@@ -6877,11 +6877,11 @@
             "updated_at": "2026-11-29T07:05:32.207201+01:00"
           },
           {
-            "id": 2194727,
-            "summoner_name": "Blue Ninja#EUW",
-            "name": "BlueNinja",
+            "id": 1249819,
+            "summoner_name": "GG Mane#EUW",
+            "name": "RG Mane",
             "is_leader": false,
-            "updated_at": "2026-11-29T07:05:32.210075+01:00"
+            "updated_at": "2026-11-29T07:05:32.218514+01:00"
           }
         ]
       },
@@ -6941,18 +6941,18 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1578853,
-            "summoner_name": "ME Lukior #EUW",
-            "name": "Lukiorus",
-            "is_leader": true,
-            "updated_at": "2026-11-16T03:07:26.940587+01:00"
-          },
-          {
             "id": 1589539,
             "summoner_name": "Zalecs05#EUW",
             "name": "Zalecs05",
             "is_leader": false,
             "updated_at": "2026-09-24T13:21:35.372536+02:00"
+          },
+          {
+            "id": 1578853,
+            "summoner_name": "ME Lukior #EUW",
+            "name": "Lukiorus",
+            "is_leader": true,
+            "updated_at": "2026-11-16T03:07:26.940587+01:00"
           },
           {
             "id": 1627495,
@@ -6962,18 +6962,18 @@
             "updated_at": "2026-09-24T13:21:35.378550+02:00"
           },
           {
-            "id": 2320600,
-            "summoner_name": "Bunu Gaming#EUW",
-            "name": "BunuGaming",
-            "is_leader": true,
-            "updated_at": "2026-11-16T03:07:26.937853+01:00"
-          },
-          {
             "id": 2325813,
             "summoner_name": "SPARKIE13#EUNE1",
             "name": "DemaciaRisingAbuser3000",
             "is_leader": false,
             "updated_at": "2026-09-24T13:21:35.375750+02:00"
+          },
+          {
+            "id": 2320600,
+            "summoner_name": "Bunu Gaming#EUW",
+            "name": "BunuGaming",
+            "is_leader": true,
+            "updated_at": "2026-11-16T03:07:26.937853+01:00"
           }
         ]
       },
@@ -7040,18 +7040,18 @@
             "updated_at": "2026-09-24T13:21:29.210024+02:00"
           },
           {
-            "id": 2315922,
-            "summoner_name": "QueenR2D2#EUW",
-            "name": "QueenR2D2",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:21:29.213069+02:00"
-          },
-          {
             "id": 2319534,
             "summoner_name": "Winter#hopei",
             "name": "Struppelkopf",
             "is_leader": true,
             "updated_at": "2026-11-10T19:35:33.021882+01:00"
+          },
+          {
+            "id": 2326958,
+            "summoner_name": "Lost The Element#EUW",
+            "name": "LostTheElement",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:21:29.206883+02:00"
           },
           {
             "id": 2320303,
@@ -7061,11 +7061,11 @@
             "updated_at": "2026-09-24T13:21:29.215727+02:00"
           },
           {
-            "id": 2326958,
-            "summoner_name": "Lost The Element#EUW",
-            "name": "LostTheElement",
+            "id": 2315922,
+            "summoner_name": "QueenR2D2#EUW",
+            "name": "QueenR2D2",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:21:29.206883+02:00"
+            "updated_at": "2026-09-24T13:21:29.213069+02:00"
           }
         ]
       },
@@ -7125,18 +7125,18 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1165836,
-            "summoner_name": "TRiM#ALB",
-            "name": "KUSHTRIM02",
-            "is_leader": true,
-            "updated_at": "2026-11-22T18:51:55.713570+01:00"
-          },
-          {
             "id": 2312104,
             "summoner_name": "Bában#8252",
             "name": "Yapistiran",
             "is_leader": true,
             "updated_at": "2026-11-22T18:51:55.719615+01:00"
+          },
+          {
+            "id": 1165836,
+            "summoner_name": "TRiM#ALB",
+            "name": "KUSHTRIM02",
+            "is_leader": true,
+            "updated_at": "2026-11-22T18:51:55.713570+01:00"
           },
           {
             "id": 2312143,
@@ -7146,18 +7146,18 @@
             "updated_at": "2026-11-22T18:51:55.717086+01:00"
           },
           {
-            "id": 2318739,
-            "summoner_name": "NightBalls#1999",
-            "name": "Sweattyballs",
-            "is_leader": true,
-            "updated_at": "2026-11-22T18:51:55.724816+01:00"
-          },
-          {
             "id": 2319345,
             "summoner_name": "Roobiinn#1337",
             "name": "Roobiinn",
             "is_leader": true,
             "updated_at": "2026-11-22T18:51:55.722283+01:00"
+          },
+          {
+            "id": 2318739,
+            "summoner_name": "NightBalls#1999",
+            "name": "Sweattyballs",
+            "is_leader": true,
+            "updated_at": "2026-11-22T18:51:55.724816+01:00"
           }
         ]
       }
@@ -7415,7 +7415,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/211000/211794.jpg?1790878967",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/211794",
-      "updated_at": "2026-11-29T08:50:42.793137+01:00"
+      "updated_at": "2026-11-29T17:35:55.355834+01:00"
     },
     "matches": [
       {
@@ -7478,14 +7478,7 @@
             "summoner_name": "Royal Scorpion#EUW",
             "name": "Royal Scorpion",
             "is_leader": false,
-            "updated_at": "2026-11-23T00:51:06.314035+01:00"
-          },
-          {
-            "id": 2275097,
-            "summoner_name": "Jίzzy el Rizzy#hs8x",
-            "name": "Jizzy el Rizzy",
-            "is_leader": true,
-            "updated_at": "2026-11-29T04:54:21.503132+01:00"
+            "updated_at": "2026-11-29T16:26:29.191822+01:00"
           },
           {
             "id": 2276210,
@@ -7500,6 +7493,13 @@
             "name": "TheChainer",
             "is_leader": false,
             "updated_at": "2026-09-24T13:24:09.626177+02:00"
+          },
+          {
+            "id": 2275097,
+            "summoner_name": "Jίzzy el Rizzy#hs8x",
+            "name": "Jizzy el Rizzy",
+            "is_leader": true,
+            "updated_at": "2026-11-29T04:54:21.503132+01:00"
           },
           {
             "id": 2325722,
@@ -7566,6 +7566,27 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2328513,
+            "summoner_name": "GVE Ratti#Prime",
+            "name": "Ratti93",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:28:21.168362+02:00"
+          },
+          {
+            "id": 2328483,
+            "summoner_name": "GVE Tryhard98#Prime",
+            "name": "DerCaptain98",
+            "is_leader": true,
+            "updated_at": "2026-11-12T03:25:14.159414+01:00"
+          },
+          {
+            "id": 2327464,
+            "summoner_name": "GVE Imbissbronko#391",
+            "name": "Imbissbronko",
+            "is_leader": true,
+            "updated_at": "2026-11-12T03:25:14.162158+01:00"
+          },
+          {
             "id": 2077214,
             "summoner_name": "GVE The Shy Ruev#PRIME",
             "name": "GetRegard",
@@ -7578,27 +7599,6 @@
             "name": "Santengetsu",
             "is_leader": true,
             "updated_at": "2026-11-12T03:25:14.156821+01:00"
-          },
-          {
-            "id": 2327464,
-            "summoner_name": "GVE Imbissbronko#391",
-            "name": "Imbissbronko",
-            "is_leader": true,
-            "updated_at": "2026-11-12T03:25:14.162158+01:00"
-          },
-          {
-            "id": 2328483,
-            "summoner_name": "GVE Tryhard98#Prime",
-            "name": "DerCaptain98",
-            "is_leader": true,
-            "updated_at": "2026-11-12T03:25:14.159414+01:00"
-          },
-          {
-            "id": 2328513,
-            "summoner_name": "GVE Ratti#Prime",
-            "name": "Ratti93",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:28:21.168362+02:00"
           }
         ]
       },
@@ -7658,13 +7658,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1020254,
-            "summoner_name": "IsThatMe#Ger",
-            "name": "IsThatMe",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:36:32.766164+02:00"
-          },
-          {
             "id": 2015205,
             "summoner_name": "Fleox3#Diff",
             "name": "SimpPatisch",
@@ -7679,6 +7672,13 @@
             "updated_at": "2026-09-24T13:36:32.768904+02:00"
           },
           {
+            "id": 2289978,
+            "summoner_name": "ADCsBabysitter#NOOT",
+            "name": "NBU",
+            "is_leader": true,
+            "updated_at": "2026-11-16T03:23:00.072484+01:00"
+          },
+          {
             "id": 2289276,
             "summoner_name": "Imprezzive#EUW",
             "name": "Imprezzive",
@@ -7686,11 +7686,11 @@
             "updated_at": "2026-09-24T13:36:32.784513+02:00"
           },
           {
-            "id": 2289978,
-            "summoner_name": "ADCsBabysitter#NOOT",
-            "name": "NBU",
-            "is_leader": true,
-            "updated_at": "2026-11-16T03:23:00.072484+01:00"
+            "id": 1020254,
+            "summoner_name": "IsThatMe#Ger",
+            "name": "IsThatMe",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:36:32.766164+02:00"
           }
         ]
       },
@@ -7703,7 +7703,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170170",
-        "updated_at": "2026-11-29T08:51:17.357543+01:00",
+        "updated_at": "2026-11-29T17:36:32.979592+01:00",
         "enemy_team": {
           "id": 212733,
           "name": "Ghost Impact Gaming Duckies",
@@ -7791,18 +7791,18 @@
             "updated_at": "2026-11-23T13:06:44.290588+01:00"
           },
           {
-            "id": 2279294,
-            "summoner_name": "Tic Tac Nautilus#GIG",
-            "name": "Tic Tac Gum",
-            "is_leader": true,
-            "updated_at": "2026-11-23T13:06:44.293157+01:00"
-          },
-          {
             "id": 2282489,
             "summoner_name": "Khada Jhin#Foon",
             "name": "AP Foon",
             "is_leader": true,
             "updated_at": "2026-11-23T13:06:44.284814+01:00"
+          },
+          {
+            "id": 2279294,
+            "summoner_name": "Tic Tac Nautilus#GIG",
+            "name": "Tic Tac Gum",
+            "is_leader": true,
+            "updated_at": "2026-11-23T13:06:44.293157+01:00"
           }
         ]
       },
@@ -7862,6 +7862,13 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2329317,
+            "summoner_name": "cursed#Anton",
+            "name": "VGS Cursed",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:16:03.104271+02:00"
+          },
+          {
             "id": 1569098,
             "summoner_name": "Witheria#LOW",
             "name": "Witheria",
@@ -7876,13 +7883,6 @@
             "updated_at": "2026-11-22T16:05:50.136420+01:00"
           },
           {
-            "id": 2326334,
-            "summoner_name": "RadioDemon#999",
-            "name": "VGS Morningstar",
-            "is_leader": true,
-            "updated_at": "2026-11-22T16:05:50.133002+01:00"
-          },
-          {
             "id": 2328948,
             "summoner_name": "Cyantrick#VIX",
             "name": "Cyantrick",
@@ -7890,11 +7890,11 @@
             "updated_at": "2026-09-30T19:51:06.220268+02:00"
           },
           {
-            "id": 2329317,
-            "summoner_name": "cursed#Anton",
-            "name": "VGS Cursed",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:16:03.104271+02:00"
+            "id": 2326334,
+            "summoner_name": "RadioDemon#999",
+            "name": "VGS Morningstar",
+            "is_leader": true,
+            "updated_at": "2026-11-22T16:05:50.133002+01:00"
           }
         ]
       },
@@ -7954,13 +7954,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 2238360,
-            "summoner_name": "Zoxyrus#LOL",
-            "name": "Zoxyrus",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:16:08.258937+02:00"
-          },
-          {
             "id": 2317004,
             "summoner_name": "Pr1nce#xoxo",
             "name": "KGA Pr1nce",
@@ -7987,6 +7980,13 @@
             "name": "SyLeR94",
             "is_leader": false,
             "updated_at": "2026-09-24T13:16:08.268395+02:00"
+          },
+          {
+            "id": 2238360,
+            "summoner_name": "Zoxyrus#LOL",
+            "name": "Zoxyrus",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:16:08.258937+02:00"
           }
         ]
       },
@@ -8046,13 +8046,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1924083,
-            "summoner_name": "kirill1501498#8556",
-            "name": "kirill1501498",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:15:52.864174+02:00"
-          },
-          {
             "id": 2325574,
             "summoner_name": "K3njirou#0805",
             "name": "K3njirou",
@@ -8065,6 +8058,13 @@
             "name": "Schnelle8",
             "is_leader": true,
             "updated_at": "2026-11-16T03:24:16.798390+01:00"
+          },
+          {
+            "id": 1924083,
+            "summoner_name": "kirill1501498#8556",
+            "name": "kirill1501498",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:15:52.864174+02:00"
           },
           {
             "id": 2326356,
@@ -8429,11 +8429,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 2193923,
-            "summoner_name": "FireMoustach#EUW",
-            "name": "FireMoustach",
+            "id": 2313505,
+            "summoner_name": "Hovercraft#EUW",
+            "name": "Hovercrafto",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:21:27.616810+01:00"
+            "updated_at": "2026-11-07T19:21:27.599436+01:00"
           },
           {
             "id": 2311010,
@@ -8441,6 +8441,13 @@
             "name": "Emperor0fSugar",
             "is_leader": false,
             "updated_at": "2026-11-07T19:21:27.611252+01:00"
+          },
+          {
+            "id": 2193923,
+            "summoner_name": "FireMoustach#EUW",
+            "name": "FireMoustach",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:21:27.616810+01:00"
           },
           {
             "id": 2311013,
@@ -8455,13 +8462,6 @@
             "name": "ChromaScale",
             "is_leader": false,
             "updated_at": "2026-11-07T19:21:27.605135+01:00"
-          },
-          {
-            "id": 2313505,
-            "summoner_name": "Hovercraft#EUW",
-            "name": "Hovercrafto",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:21:27.599436+01:00"
           }
         ]
       },
@@ -8689,11 +8689,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1293308,
-            "summoner_name": "TRR Noah Nung#TRR",
-            "name": "Legendofdeath",
+            "id": 2297797,
+            "summoner_name": "Honkilisk#Honk",
+            "name": "Honkilisk",
             "is_leader": false,
-            "updated_at": "2026-11-12T16:23:22.543698+01:00"
+            "updated_at": "2026-09-20T15:10:36.672893+02:00"
           },
           {
             "id": 2293897,
@@ -8703,6 +8703,13 @@
             "updated_at": "2026-09-20T15:10:36.668581+02:00"
           },
           {
+            "id": 2327561,
+            "summoner_name": "Xatu#XR2",
+            "name": "RisingXatu",
+            "is_leader": false,
+            "updated_at": "2026-09-20T15:10:36.665216+02:00"
+          },
+          {
             "id": 2296408,
             "summoner_name": "Jalapeño#Salsa",
             "name": "SpicyPiquant",
@@ -8710,18 +8717,11 @@
             "updated_at": "2026-10-04T04:09:25.595823+02:00"
           },
           {
-            "id": 2297797,
-            "summoner_name": "Honkilisk#Honk",
-            "name": "Honkilisk",
+            "id": 1293308,
+            "summoner_name": "TRR Noah Nung#TRR",
+            "name": "Legendofdeath",
             "is_leader": false,
-            "updated_at": "2026-09-20T15:10:36.672893+02:00"
-          },
-          {
-            "id": 2327561,
-            "summoner_name": "Xatu#XR2",
-            "name": "RisingXatu",
-            "is_leader": false,
-            "updated_at": "2026-09-20T15:10:36.665216+02:00"
+            "updated_at": "2026-11-12T16:23:22.543698+01:00"
           }
         ]
       },
@@ -8781,18 +8781,18 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2326538,
+            "summoner_name": "NTH Letzter tanz#NTH",
+            "name": "Letzter Tanz",
+            "is_leader": true,
+            "updated_at": "2026-11-29T04:55:14.278891+01:00"
+          },
+          {
             "id": 680501,
             "summoner_name": "afll19#EUW",
             "name": "afll19",
             "is_leader": true,
             "updated_at": "2026-11-09T03:05:54.439916+01:00"
-          },
-          {
-            "id": 1477916,
-            "summoner_name": "WiWiWi Cat#Kitty",
-            "name": "LeaUmbreon",
-            "is_leader": true,
-            "updated_at": "2026-11-11T03:08:51.426220+01:00"
           },
           {
             "id": 1593400,
@@ -8809,11 +8809,11 @@
             "updated_at": "2026-11-29T04:39:55.805236+01:00"
           },
           {
-            "id": 2326538,
-            "summoner_name": "NTH Letzter tanz#NTH",
-            "name": "Letzter Tanz",
+            "id": 1477916,
+            "summoner_name": "WiWiWi Cat#Kitty",
+            "name": "LeaUmbreon",
             "is_leader": true,
-            "updated_at": "2026-11-29T04:55:14.278891+01:00"
+            "updated_at": "2026-11-11T03:08:51.426220+01:00"
           }
         ]
       },
@@ -8887,11 +8887,11 @@
             "updated_at": "2026-11-07T19:21:45.409572+01:00"
           },
           {
-            "id": 2185168,
-            "summoner_name": "Ventus#KH13",
-            "name": "Ventus11",
-            "is_leader": false,
-            "updated_at": "2026-11-17T03:05:59.615193+01:00"
+            "id": 2318348,
+            "summoner_name": "Viveeh#Diana",
+            "name": "Viveeh",
+            "is_leader": true,
+            "updated_at": "2026-11-16T03:06:30.449249+01:00"
           },
           {
             "id": 2270287,
@@ -8901,11 +8901,11 @@
             "updated_at": "2026-11-07T19:21:45.403274+01:00"
           },
           {
-            "id": 2318348,
-            "summoner_name": "Viveeh#Diana",
-            "name": "Viveeh",
-            "is_leader": true,
-            "updated_at": "2026-11-16T03:06:30.449249+01:00"
+            "id": 2185168,
+            "summoner_name": "Ventus#KH13",
+            "name": "Ventus11",
+            "is_leader": false,
+            "updated_at": "2026-11-17T03:05:59.615193+01:00"
           }
         ]
       }
@@ -9053,11 +9053,25 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2329281,
+            "summoner_name": "Delta#GYDQ",
+            "name": "SchromSkowskI",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:22:30.954013+01:00"
+          },
+          {
             "id": 1522406,
             "summoner_name": "NicoDG#2222",
             "name": "NicoDGee",
             "is_leader": false,
             "updated_at": "2026-11-07T19:22:30.950630+01:00"
+          },
+          {
+            "id": 2329361,
+            "summoner_name": "Ollee Sin#404",
+            "name": "Olley Sin",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:22:30.947203+01:00"
           },
           {
             "id": 2329278,
@@ -9072,20 +9086,6 @@
             "name": "IParasite",
             "is_leader": false,
             "updated_at": "2026-11-07T19:22:30.956940+01:00"
-          },
-          {
-            "id": 2329281,
-            "summoner_name": "Delta#GYDQ",
-            "name": "SchromSkowskI",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:22:30.954013+01:00"
-          },
-          {
-            "id": 2329361,
-            "summoner_name": "Ollee Sin#404",
-            "name": "Olley Sin",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:22:30.947203+01:00"
           }
         ]
       },
@@ -9145,11 +9145,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1898571,
-            "summoner_name": "SickoMode#SUP",
-            "name": "SickoMode_LoL",
+            "id": 2126466,
+            "summoner_name": "vdar#nord",
+            "name": "nordic winter",
             "is_leader": false,
-            "updated_at": "2026-09-24T23:06:10.594905+02:00"
+            "updated_at": "2026-09-24T23:06:10.592170+02:00"
           },
           {
             "id": 1949507,
@@ -9157,13 +9157,6 @@
             "name": "Jasuchino",
             "is_leader": false,
             "updated_at": "2026-09-24T23:06:10.587004+02:00"
-          },
-          {
-            "id": 2126466,
-            "summoner_name": "vdar#nord",
-            "name": "nordic winter",
-            "is_leader": false,
-            "updated_at": "2026-09-24T23:06:10.592170+02:00"
           },
           {
             "id": 2307587,
@@ -9178,6 +9171,13 @@
             "name": "raiinn7",
             "is_leader": true,
             "updated_at": "2026-11-22T12:36:05.314710+01:00"
+          },
+          {
+            "id": 1898571,
+            "summoner_name": "SickoMode#SUP",
+            "name": "SickoMode_LoL",
+            "is_leader": false,
+            "updated_at": "2026-09-24T23:06:10.594905+02:00"
           }
         ]
       },
@@ -9237,13 +9237,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 872651,
-            "summoner_name": "Lennn#1312",
-            "name": "t0rer",
-            "is_leader": false,
-            "updated_at": "2026-09-19T16:15:09.892920+02:00"
-          },
-          {
             "id": 1513859,
             "summoner_name": "Tabbs#MILKS",
             "name": "Tabbs",
@@ -9258,11 +9251,11 @@
             "updated_at": "2026-09-19T16:15:09.897177+02:00"
           },
           {
-            "id": 1517372,
-            "summoner_name": "McLovin#260",
-            "name": "Kanecchi",
+            "id": 872651,
+            "summoner_name": "Lennn#1312",
+            "name": "t0rer",
             "is_leader": false,
-            "updated_at": "2026-09-19T16:15:09.883970+02:00"
+            "updated_at": "2026-09-19T16:15:09.892920+02:00"
           },
           {
             "id": 1518548,
@@ -9270,6 +9263,13 @@
             "name": "OGSnejK",
             "is_leader": false,
             "updated_at": "2026-09-19T16:15:09.888636+02:00"
+          },
+          {
+            "id": 1517372,
+            "summoner_name": "McLovin#260",
+            "name": "Kanecchi",
+            "is_leader": false,
+            "updated_at": "2026-09-19T16:15:09.883970+02:00"
           }
         ]
       },
@@ -9329,18 +9329,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1503764,
-            "summoner_name": "WEICH Dixon#WEICH",
-            "name": "OG_Dixon",
+            "id": 2311840,
+            "summoner_name": "WEICH Frenzy#briar",
+            "name": "aser150",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:22:37.266266+01:00"
-          },
-          {
-            "id": 1503767,
-            "summoner_name": "LordWolfing#EUW",
-            "name": "LordWolfing",
-            "is_leader": false,
-            "updated_at": "2026-09-19T17:28:55.669660+02:00"
+            "updated_at": "2026-11-07T19:22:37.258263+01:00"
           },
           {
             "id": 2297807,
@@ -9357,11 +9350,18 @@
             "updated_at": "2026-11-07T19:22:37.272378+01:00"
           },
           {
-            "id": 2311840,
-            "summoner_name": "WEICH Frenzy#briar",
-            "name": "aser150",
+            "id": 1503764,
+            "summoner_name": "WEICH Dixon#WEICH",
+            "name": "OG_Dixon",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:22:37.258263+01:00"
+            "updated_at": "2026-11-07T19:22:37.266266+01:00"
+          },
+          {
+            "id": 1503767,
+            "summoner_name": "LordWolfing#EUW",
+            "name": "LordWolfing",
+            "is_leader": false,
+            "updated_at": "2026-09-19T17:28:55.669660+02:00"
           }
         ]
       },
@@ -9421,11 +9421,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1902058,
-            "summoner_name": "A Retr0 Moment#Bomba",
-            "name": "ReTr0NotFound",
+            "id": 2329217,
+            "summoner_name": "CouldntCareLesss#4Real",
+            "name": "Marek - CCless",
             "is_leader": false,
-            "updated_at": "2026-11-07T19:22:39.367438+01:00"
+            "updated_at": "2026-11-07T19:22:39.373080+01:00"
           },
           {
             "id": 2121698,
@@ -9442,18 +9442,18 @@
             "updated_at": "2026-11-07T19:22:39.364247+01:00"
           },
           {
+            "id": 1902058,
+            "summoner_name": "A Retr0 Moment#Bomba",
+            "name": "ReTr0NotFound",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:22:39.367438+01:00"
+          },
+          {
             "id": 2329215,
             "summoner_name": "Faymzee#123",
             "name": "Zenprd",
             "is_leader": false,
             "updated_at": "2026-11-07T19:22:39.370310+01:00"
-          },
-          {
-            "id": 2329217,
-            "summoner_name": "CouldntCareLesss#4Real",
-            "name": "Marek - CCless",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:22:39.373080+01:00"
           }
         ]
       },
@@ -9513,25 +9513,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1550525,
-            "summoner_name": "ANX Tilikum#ANX",
-            "name": "ANX Tilikum",
-            "is_leader": false,
-            "updated_at": "2026-09-19T18:37:29.330959+02:00"
-          },
-          {
             "id": 1644198,
             "summoner_name": "ANX Note#PIECE",
             "name": "OverHazard",
             "is_leader": false,
             "updated_at": "2026-09-19T18:37:29.326165+02:00"
-          },
-          {
-            "id": 1671864,
-            "summoner_name": "ANX FreeWilly#ANX",
-            "name": "ANX FreeWilly",
-            "is_leader": true,
-            "updated_at": "2026-11-12T22:37:08.124156+01:00"
           },
           {
             "id": 2326322,
@@ -9546,6 +9532,20 @@
             "name": "Heartmeander",
             "is_leader": false,
             "updated_at": "2026-09-19T18:37:29.316579+02:00"
+          },
+          {
+            "id": 1671864,
+            "summoner_name": "ANX FreeWilly#ANX",
+            "name": "ANX FreeWilly",
+            "is_leader": true,
+            "updated_at": "2026-11-12T22:37:08.124156+01:00"
+          },
+          {
+            "id": 1550525,
+            "summoner_name": "ANX Tilikum#ANX",
+            "name": "ANX Tilikum",
+            "is_leader": false,
+            "updated_at": "2026-09-19T18:37:29.330959+02:00"
           }
         ]
       },
@@ -9605,13 +9605,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1021295,
-            "summoner_name": "Maggus#COACH",
-            "name": "XV VI XXI",
-            "is_leader": true,
-            "updated_at": "2026-11-08T03:05:11.534897+01:00"
-          },
-          {
             "id": 1603687,
             "summoner_name": "Bob Cicherillo#MID",
             "name": "ruffy7ruffy",
@@ -9626,11 +9619,11 @@
             "updated_at": "2026-09-24T16:14:56.932716+02:00"
           },
           {
-            "id": 2263678,
-            "summoner_name": "Bob Cicherillo#ADC",
-            "name": "CreamPyke",
-            "is_leader": false,
-            "updated_at": "2026-09-24T16:14:56.930187+02:00"
+            "id": 1021295,
+            "summoner_name": "Maggus#COACH",
+            "name": "XV VI XXI",
+            "is_leader": true,
+            "updated_at": "2026-11-08T03:05:11.534897+01:00"
           },
           {
             "id": 2329171,
@@ -9638,6 +9631,13 @@
             "name": "QageL",
             "is_leader": false,
             "updated_at": "2026-09-24T16:14:56.925337+02:00"
+          },
+          {
+            "id": 2263678,
+            "summoner_name": "Bob Cicherillo#ADC",
+            "name": "CreamPyke",
+            "is_leader": false,
+            "updated_at": "2026-09-24T16:14:56.930187+02:00"
           }
         ]
       },
@@ -9697,13 +9697,6 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1709548,
-            "summoner_name": "EnjaChester#FPSup",
-            "name": "EnjaChester",
-            "is_leader": false,
-            "updated_at": "2026-11-07T19:22:47.718215+01:00"
-          },
-          {
             "id": 2021961,
             "summoner_name": "Raphael#FPTop",
             "name": "Randery",
@@ -9716,6 +9709,13 @@
             "name": "Switching Spark",
             "is_leader": false,
             "updated_at": "2026-11-07T19:22:47.714222+01:00"
+          },
+          {
+            "id": 1709548,
+            "summoner_name": "EnjaChester#FPSup",
+            "name": "EnjaChester",
+            "is_leader": false,
+            "updated_at": "2026-11-07T19:22:47.718215+01:00"
           },
           {
             "id": 2025357,
@@ -9796,11 +9796,11 @@
             "updated_at": "2026-11-07T19:37:17.559285+01:00"
           },
           {
-            "id": 1240885,
-            "summoner_name": "Willicsacsi#WwW",
-            "name": "Klunkerwilli",
+            "id": 1935947,
+            "summoner_name": "Willissang#WwW",
+            "name": "Willi Winter der Winzer",
             "is_leader": true,
-            "updated_at": "2026-11-07T19:37:17.555455+01:00"
+            "updated_at": "2026-11-07T19:37:17.552147+01:00"
           },
           {
             "id": 1743084,
@@ -9810,18 +9810,18 @@
             "updated_at": "2026-11-07T19:37:17.562568+01:00"
           },
           {
-            "id": 1935947,
-            "summoner_name": "Willissang#WwW",
-            "name": "Willi Winter der Winzer",
-            "is_leader": true,
-            "updated_at": "2026-11-07T19:37:17.552147+01:00"
-          },
-          {
             "id": 1935955,
             "summoner_name": "Williyusi#WwW",
             "name": "Williyusi",
             "is_leader": true,
             "updated_at": "2026-11-07T19:37:17.547944+01:00"
+          },
+          {
+            "id": 1240885,
+            "summoner_name": "Willicsacsi#WwW",
+            "name": "Klunkerwilli",
+            "is_leader": true,
+            "updated_at": "2026-11-07T19:37:17.555455+01:00"
           }
         ]
       },
@@ -9881,11 +9881,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1581211,
-            "summoner_name": "PRM Phylax#Theo",
-            "name": "Smolli",
-            "is_leader": true,
-            "updated_at": "2026-11-08T03:08:52.649211+01:00"
+            "id": 2326115,
+            "summoner_name": "AOM Noctua#Nyx",
+            "name": "AOM Noctua",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:26:46.277374+02:00"
           },
           {
             "id": 2096038,
@@ -9895,13 +9895,6 @@
             "updated_at": "2026-11-07T19:22:51.964269+01:00"
           },
           {
-            "id": 2179058,
-            "summoner_name": "FYRO Seeker#PRL",
-            "name": "FYRO Seeker",
-            "is_leader": false,
-            "updated_at": "2026-11-24T03:25:01.379070+01:00"
-          },
-          {
             "id": 2325771,
             "summoner_name": "KitKat#dog",
             "name": "windcutter",
@@ -9909,11 +9902,18 @@
             "updated_at": "2026-09-24T13:26:46.270170+02:00"
           },
           {
-            "id": 2326115,
-            "summoner_name": "AOM Noctua#Nyx",
-            "name": "AOM Noctua",
+            "id": 2179058,
+            "summoner_name": "FYRO Seeker#PRL",
+            "name": "FYRO Seeker",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:26:46.277374+02:00"
+            "updated_at": "2026-11-24T03:25:01.379070+01:00"
+          },
+          {
+            "id": 1581211,
+            "summoner_name": "PRM Phylax#Theo",
+            "name": "Smolli",
+            "is_leader": true,
+            "updated_at": "2026-11-08T03:08:52.649211+01:00"
           }
         ]
       },
@@ -9973,11 +9973,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 1675156,
-            "summoner_name": "Provocative Soul#EUW",
-            "name": "Provocative Soul",
+            "id": 2113186,
+            "summoner_name": "WarKacken#EUW",
+            "name": "xX_Pixel_XxX_Harambe_Xx",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:26:49.433960+02:00"
+            "updated_at": "2026-09-24T13:26:49.439559+02:00"
           },
           {
             "id": 2093262,
@@ -9994,11 +9994,11 @@
             "updated_at": "2026-09-24T13:26:49.442372+02:00"
           },
           {
-            "id": 2113186,
-            "summoner_name": "WarKacken#EUW",
-            "name": "xX_Pixel_XxX_Harambe_Xx",
+            "id": 1675156,
+            "summoner_name": "Provocative Soul#EUW",
+            "name": "Provocative Soul",
             "is_leader": false,
-            "updated_at": "2026-09-24T13:26:49.439559+02:00"
+            "updated_at": "2026-09-24T13:26:49.433960+02:00"
           },
           {
             "id": 2326869,
@@ -10072,20 +10072,6 @@
             "updated_at": "2026-09-24T13:26:52.582426+02:00"
           },
           {
-            "id": 2274615,
-            "summoner_name": "yparamee#uma",
-            "name": "yParamee",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:26:52.586440+02:00"
-          },
-          {
-            "id": 2274616,
-            "summoner_name": "KAISER#uma",
-            "name": "KA1SER",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:26:52.597516+02:00"
-          },
-          {
             "id": 2277678,
             "summoner_name": "rxdw99#009",
             "name": "roschbosch",
@@ -10098,6 +10084,20 @@
             "name": "Maiqsaiq",
             "is_leader": false,
             "updated_at": "2026-09-24T13:26:52.590135+02:00"
+          },
+          {
+            "id": 2274615,
+            "summoner_name": "yparamee#uma",
+            "name": "yParamee",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:26:52.586440+02:00"
+          },
+          {
+            "id": 2274616,
+            "summoner_name": "KAISER#uma",
+            "name": "KA1SER",
+            "is_leader": false,
+            "updated_at": "2026-09-24T13:26:52.597516+02:00"
           }
         ]
       },
@@ -10157,18 +10157,18 @@
         ],
         "enemy_lineup": [
           {
+            "id": 2319464,
+            "summoner_name": "RDC KazukyZ#8255",
+            "name": "RDC KazukyZ",
+            "is_leader": true,
+            "updated_at": "2026-11-18T19:35:27.860753+01:00"
+          },
+          {
             "id": 549391,
             "summoner_name": "Winckel#EUW",
             "name": "Winckel",
             "is_leader": true,
             "updated_at": "2026-11-29T03:05:34.078366+01:00"
-          },
-          {
-            "id": 1678616,
-            "summoner_name": "RDC Archer#EUWIV",
-            "name": "RDC Archer",
-            "is_leader": true,
-            "updated_at": "2026-11-18T19:35:27.863783+01:00"
           },
           {
             "id": 2159989,
@@ -10178,18 +10178,18 @@
             "updated_at": "2026-11-29T03:05:34.073062+01:00"
           },
           {
+            "id": 1678616,
+            "summoner_name": "RDC Archer#EUWIV",
+            "name": "RDC Archer",
+            "is_leader": true,
+            "updated_at": "2026-11-18T19:35:27.863783+01:00"
+          },
+          {
             "id": 2301241,
             "summoner_name": "Der Rizzard #EUW",
             "name": "jaron2000",
             "is_leader": true,
             "updated_at": "2026-11-18T19:35:27.854472+01:00"
-          },
-          {
-            "id": 2319464,
-            "summoner_name": "RDC KazukyZ#8255",
-            "name": "RDC KazukyZ",
-            "is_leader": true,
-            "updated_at": "2026-11-18T19:35:27.860753+01:00"
           }
         ]
       },
@@ -10305,11 +10305,11 @@
         ],
         "enemy_lineup": [
           {
-            "id": 631967,
-            "summoner_name": "AbsOlut#024",
-            "name": "AbsOlut91",
-            "is_leader": false,
-            "updated_at": "2026-09-24T13:26:59.861112+02:00"
+            "id": 1753600,
+            "summoner_name": "Bubble Rhino#EUW",
+            "name": "Seyohu",
+            "is_leader": true,
+            "updated_at": "2026-11-18T18:20:46.163999+01:00"
           },
           {
             "id": 783361,
@@ -10319,11 +10319,11 @@
             "updated_at": "2026-11-18T18:20:46.173681+01:00"
           },
           {
-            "id": 1753600,
-            "summoner_name": "Bubble Rhino#EUW",
-            "name": "Seyohu",
-            "is_leader": true,
-            "updated_at": "2026-11-18T18:20:46.163999+01:00"
+            "id": 2320138,
+            "summoner_name": "Gosupei#Gosu",
+            "name": "Gosupei",
+            "is_leader": false,
+            "updated_at": "2026-11-16T07:05:50.284557+01:00"
           },
           {
             "id": 2282991,
@@ -10333,11 +10333,11 @@
             "updated_at": "2026-11-21T03:25:53.898154+01:00"
           },
           {
-            "id": 2320138,
-            "summoner_name": "Gosupei#Gosu",
-            "name": "Gosupei",
+            "id": 631967,
+            "summoner_name": "AbsOlut#024",
+            "name": "AbsOlut91",
             "is_leader": false,
-            "updated_at": "2026-11-16T07:05:50.284557+01:00"
+            "updated_at": "2026-09-24T13:26:59.861112+02:00"
           }
         ]
       }
