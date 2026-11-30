@@ -86,26 +86,6 @@
       },
       {
         "playerId": "UNKNOWN_LOCAL",
-        "gameName": "UIC Cerberus#GOATZ",
-        "role": "UNKNOWN",
-        "rosterStatus": "api_only",
-        "isCaptain": true,
-        "api_id": 2146402,
-        "in_api_roster": true,
-        "missing_in_local": true
-      },
-      {
-        "playerId": "UNKNOWN_LOCAL",
-        "gameName": "UIC Goku#UIC",
-        "role": "UNKNOWN",
-        "rosterStatus": "api_only",
-        "isCaptain": true,
-        "api_id": 1582963,
-        "in_api_roster": true,
-        "missing_in_local": true
-      },
-      {
-        "playerId": "UNKNOWN_LOCAL",
         "gameName": "UIC piapiob#123",
         "role": "UNKNOWN",
         "rosterStatus": "api_only",
@@ -122,7 +102,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/116000/116908.jpg?1768526642",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/116908",
-      "updated_at": "2026-11-30T04:36:20.217869+01:00"
+      "updated_at": "2026-11-30T04:51:27.456786+01:00"
     },
     "matches": [
       {
@@ -397,7 +377,7 @@
             "summoner_name": "MOJOxy#TOWA",
             "name": "Mojoxy",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:35:53.788445+01:00"
+            "updated_at": "2026-11-30T04:55:58.591873+01:00"
           }
         ]
       },
@@ -559,8 +539,8 @@
             "id": 2070898,
             "summoner_name": "Xardas#BOT",
             "name": "MentorXardas",
-            "is_leader": false,
-            "updated_at": "2026-11-30T04:40:49.987737+01:00"
+            "is_leader": true,
+            "updated_at": "2026-11-30T04:52:28.247955+01:00"
           },
           {
             "id": 2142838,
@@ -574,14 +554,14 @@
             "summoner_name": "BS Beat#0707",
             "name": "BS Beat",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:40:49.979392+01:00"
+            "updated_at": "2026-11-30T12:05:19.111925+01:00"
           },
           {
             "id": 2032954,
             "summoner_name": "AveCaesarSalad#RSC",
             "name": "avecaesarsalad",
             "is_leader": false,
-            "updated_at": "2026-11-30T04:40:49.984592+01:00"
+            "updated_at": "2026-11-30T04:52:28.258548+01:00"
           }
         ]
       },
@@ -740,7 +720,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212586.jpg?1790233362",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212586",
-      "updated_at": "2026-11-30T04:25:07.359121+01:00"
+      "updated_at": "2026-11-30T04:55:22.050398+01:00"
     },
     "matches": [
       {
@@ -1438,7 +1418,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212852.jpg?1792708654",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212852",
-      "updated_at": "2026-11-30T04:26:19.111674+01:00"
+      "updated_at": "2026-11-30T04:56:33.078358+01:00"
     },
     "matches": [
       {
@@ -1492,7 +1472,7 @@
             "summoner_name": "UIC Ace#ACE",
             "name": "FT Ace",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           }
         ],
         "enemy_lineup": [
@@ -1507,15 +1487,15 @@
             "id": 1982023,
             "summoner_name": "Kritox#sun",
             "name": "xKritox",
-            "is_leader": false,
-            "updated_at": "2026-11-08T03:26:23.985175+01:00"
+            "is_leader": true,
+            "updated_at": "2026-11-30T11:50:56.615482+01:00"
           },
           {
             "id": 1590157,
             "summoner_name": "ND Ülnn#NEWD",
             "name": "Jwugi",
             "is_leader": false,
-            "updated_at": "2026-11-08T03:26:23.984363+01:00"
+            "updated_at": "2026-11-30T11:50:56.632013+01:00"
           },
           {
             "id": 1967955,
@@ -1529,7 +1509,7 @@
             "summoner_name": "Brentoan#EUW",
             "name": "Brentoan",
             "is_leader": false,
-            "updated_at": "2026-11-08T03:26:23.982668+01:00"
+            "updated_at": "2026-11-30T11:50:56.636300+01:00"
           }
         ]
       },
@@ -1584,7 +1564,7 @@
             "summoner_name": "UIC Ace#ACE",
             "name": "FT Ace",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           }
         ],
         "enemy_lineup": [
@@ -1676,7 +1656,7 @@
             "summoner_name": "UIC Ace#ACE",
             "name": "FT Ace",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           }
         ],
         "enemy_lineup": [
@@ -1768,7 +1748,7 @@
             "summoner_name": "UIC Ace#ACE",
             "name": "FT Ace",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           }
         ],
         "enemy_lineup": [
@@ -1860,7 +1840,7 @@
             "summoner_name": "UIC Ace#ACE",
             "name": "FT Ace",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           }
         ],
         "enemy_lineup": [
@@ -1952,7 +1932,7 @@
             "summoner_name": "UIC Ace#ACE",
             "name": "FT Ace",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           }
         ],
         "enemy_lineup": [
@@ -1975,7 +1955,7 @@
             "summoner_name": "movement#CN1",
             "name": "movementCN",
             "is_leader": false,
-            "updated_at": "2026-11-30T04:36:54.680730+01:00"
+            "updated_at": "2026-11-30T04:53:45.535584+01:00"
           },
           {
             "id": 2017145,
@@ -2072,7 +2052,7 @@
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:26:19.117987+01:00"
+            "updated_at": "2026-11-30T04:56:33.085155+01:00"
           },
           {
             "id": 2228388,
@@ -2164,7 +2144,7 @@
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:26:19.117987+01:00"
+            "updated_at": "2026-11-30T04:56:33.085155+01:00"
           },
           {
             "id": 2228388,
@@ -2256,7 +2236,7 @@
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:26:19.117987+01:00"
+            "updated_at": "2026-11-30T04:56:33.085155+01:00"
           },
           {
             "id": 2228388,
@@ -2348,7 +2328,7 @@
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:26:19.117987+01:00"
+            "updated_at": "2026-11-30T04:56:33.085155+01:00"
           },
           {
             "id": 2330276,
@@ -2440,7 +2420,7 @@
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:26:19.117987+01:00"
+            "updated_at": "2026-11-30T04:56:33.085155+01:00"
           },
           {
             "id": 2228388,
@@ -2532,7 +2512,7 @@
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:26:19.117987+01:00"
+            "updated_at": "2026-11-30T04:56:33.085155+01:00"
           },
           {
             "id": 2228388,
@@ -2624,7 +2604,7 @@
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:26:19.117987+01:00"
+            "updated_at": "2026-11-30T04:56:33.085155+01:00"
           },
           {
             "id": 2228388,
@@ -2682,7 +2662,7 @@
             "summoner_name": "GIG Leon#SXY",
             "name": "Leon_Gaming9",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:40:02.354540+01:00"
+            "updated_at": "2026-11-30T15:36:18.847211+01:00"
           },
           {
             "id": 2288985,
@@ -2716,7 +2696,7 @@
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:26:19.117987+01:00"
+            "updated_at": "2026-11-30T04:56:33.085155+01:00"
           },
           {
             "id": 2228388,
@@ -2830,9 +2810,9 @@
         "discordId": "399959698062966794",
         "rosterStatus": "starter",
         "isCaptain": false,
-        "api_id": null,
-        "api_name": null,
-        "in_api_roster": false
+        "api_id": 1916010,
+        "api_name": "Levin2Go",
+        "in_api_roster": true
       },
       {
         "playerId": "0092",
@@ -2858,9 +2838,9 @@
         "discordId": "252742177401077761",
         "rosterStatus": "starter",
         "isCaptain": false,
-        "api_id": null,
-        "api_name": null,
-        "in_api_roster": false
+        "api_id": 1949531,
+        "api_name": "xPhantox",
+        "in_api_roster": true
       },
       {
         "playerId": "0036",
@@ -2878,11 +2858,41 @@
       },
       {
         "playerId": "UNKNOWN_LOCAL",
+        "gameName": "Drb best AD#drb",
+        "role": "UNKNOWN",
+        "rosterStatus": "api_only",
+        "isCaptain": false,
+        "api_id": 1811338,
+        "in_api_roster": true,
+        "missing_in_local": true
+      },
+      {
+        "playerId": "UNKNOWN_LOCAL",
         "gameName": "イザナミ#MUCGG",
         "role": "UNKNOWN",
         "rosterStatus": "api_only",
         "isCaptain": false,
         "api_id": 2026457,
+        "in_api_roster": true,
+        "missing_in_local": true
+      },
+      {
+        "playerId": "UNKNOWN_LOCAL",
+        "gameName": "UIC fiderum#274",
+        "role": "UNKNOWN",
+        "rosterStatus": "api_only",
+        "isCaptain": false,
+        "api_id": 2023541,
+        "in_api_roster": true,
+        "missing_in_local": true
+      },
+      {
+        "playerId": "UNKNOWN_LOCAL",
+        "gameName": "ATN MukaMukaEyyy#EUW",
+        "role": "UNKNOWN",
+        "rosterStatus": "api_only",
+        "isCaptain": false,
+        "api_id": 2022857,
         "in_api_roster": true,
         "missing_in_local": true
       }
@@ -2894,7 +2904,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/208000/208606.jpg?1786906544",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/208606",
-      "updated_at": "2026-11-30T04:25:24.529678+01:00"
+      "updated_at": "2026-11-30T04:55:38.263594+01:00"
     },
     "matches": [
       {
@@ -2933,22 +2943,22 @@
             "id": 1916010,
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.471182+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.283235+01:00"
           },
           {
             "id": 1949531,
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.481692+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.278933+01:00"
           },
           {
             "id": 2023541,
             "summoner_name": "UIC fiderum#274",
             "name": "fiderum",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.478397+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.270365+01:00"
           }
         ],
         "enemy_lineup": [
@@ -3032,15 +3042,15 @@
             "id": 1916010,
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.471182+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.283235+01:00"
           },
           {
             "id": 1949531,
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.481692+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.278933+01:00"
           }
         ],
         "enemy_lineup": [
@@ -3124,15 +3134,15 @@
             "id": 1916010,
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.471182+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.283235+01:00"
           },
           {
             "id": 1949531,
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.481692+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.278933+01:00"
           }
         ],
         "enemy_lineup": [
@@ -3229,22 +3239,22 @@
             "id": 1916010,
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.471182+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.283235+01:00"
           },
           {
             "id": 1949531,
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.481692+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.278933+01:00"
           },
           {
             "id": 2023541,
             "summoner_name": "UIC fiderum#274",
             "name": "fiderum",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.478397+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.270365+01:00"
           }
         ],
         "enemy_lineup": [
@@ -3328,15 +3338,15 @@
             "id": 1916010,
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.471182+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.283235+01:00"
           },
           {
             "id": 1949531,
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.481692+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.278933+01:00"
           }
         ],
         "enemy_lineup": [
@@ -3420,15 +3430,15 @@
             "id": 1916010,
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.471182+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.283235+01:00"
           },
           {
             "id": 1949531,
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:20.481692+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:38.278933+01:00"
           }
         ],
         "enemy_lineup": [
@@ -3444,7 +3454,7 @@
             "summoner_name": "TPM Xaver#Xaver",
             "name": "Xaver122",
             "is_leader": false,
-            "updated_at": "2026-11-24T03:21:44.368128+01:00"
+            "updated_at": "2026-11-30T12:05:19.130312+01:00"
           },
           {
             "id": 554131,
@@ -3556,9 +3566,9 @@
         "discordId": "530753578655023126",
         "rosterStatus": "staff",
         "isCaptain": false,
-        "api_id": 2242392,
-        "api_name": "GER spectator Account",
-        "in_api_roster": true
+        "api_id": null,
+        "api_name": null,
+        "in_api_roster": false
       },
       {
         "playerId": "UNKNOWN_LOCAL",
@@ -3685,8 +3695,8 @@
         "updated_at": "2026-11-07T19:24:57.095601+01:00",
         "enemy_team": {
           "id": 199850,
-          "name": "Second Time Alive Eclipse",
-          "team_tag": "2TA",
+          "name": "Eren eSports",
+          "team_tag": "EREN",
           "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/199850",
           "logo_url": null
         },
@@ -3733,35 +3743,35 @@
             "summoner_name": "Blump#FISH",
             "name": "GGUS CptMorgan",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:20:57.195594+01:00"
+            "updated_at": "2026-11-30T11:50:56.657187+01:00"
           },
           {
             "id": 2142854,
             "summoner_name": "Eren#JGL",
             "name": "Erenando",
             "is_leader": true,
-            "updated_at": "2026-11-23T22:36:03.844019+01:00"
+            "updated_at": "2026-11-30T12:05:30.245124+01:00"
           },
           {
             "id": 1514792,
             "summoner_name": "Mads#rain",
             "name": "Madsife",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:20:57.192155+01:00"
+            "updated_at": "2026-11-30T11:50:56.660695+01:00"
           },
           {
             "id": 2241267,
             "summoner_name": "Eren#MlD",
             "name": "Geliog",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:20:57.189344+01:00"
+            "updated_at": "2026-11-30T11:50:56.653192+01:00"
           },
           {
             "id": 1510967,
             "summoner_name": "Eren#CHNQ",
             "name": "Schniggelaus",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:20:57.186544+01:00"
+            "updated_at": "2026-11-30T11:50:56.665116+01:00"
           }
         ]
       },
@@ -4064,8 +4074,8 @@
             "id": 2075938,
             "summoner_name": "TFT Emperor#dia2",
             "name": "emperortop",
-            "is_leader": false,
-            "updated_at": "2026-11-30T04:25:44.770486+01:00"
+            "is_leader": true,
+            "updated_at": "2026-11-30T15:35:36.275446+01:00"
           },
           {
             "id": 1594981,
@@ -4079,7 +4089,7 @@
             "summoner_name": "FiZZi#245",
             "name": "FIZZi",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:24:03.634817+01:00"
+            "updated_at": "2026-11-30T04:54:15.950277+01:00"
           },
           {
             "id": 2330074,
@@ -4262,7 +4272,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/208000/208131.jpg?1778157742",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/208131",
-      "updated_at": "2026-11-30T04:24:26.934546+01:00"
+      "updated_at": "2026-11-30T04:54:40.312171+01:00"
     },
     "matches": [
       {
@@ -4812,8 +4822,8 @@
             "id": 2059058,
             "summoner_name": "Victor Boniface#EUW",
             "name": "Victor Boniface",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:38:54.365205+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:53:06.858094+01:00"
           }
         ]
       },
@@ -5219,7 +5229,7 @@
             "summoner_name": "GVE Fulltank#Prime",
             "name": "Fulltank",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:41:39.644351+01:00"
+            "updated_at": "2026-11-30T04:56:41.115302+01:00"
           },
           {
             "id": 2111026,
@@ -5601,7 +5611,7 @@
             "summoner_name": "Cali go brrr#LUMI",
             "name": "Calindroxx",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:40:29.636947+01:00"
+            "updated_at": "2026-11-30T04:54:27.222529+01:00"
           },
           {
             "id": 1849181,
@@ -5695,6 +5705,16 @@
         "api_id": null,
         "api_name": null,
         "in_api_roster": false
+      },
+      {
+        "playerId": "UNKNOWN_LOCAL",
+        "gameName": "UIC Goku#UIC",
+        "role": "UNKNOWN",
+        "rosterStatus": "api_only",
+        "isCaptain": true,
+        "api_id": 1582963,
+        "in_api_roster": true,
+        "missing_in_local": true
       }
     ],
     "api_meta": {
@@ -5704,7 +5724,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/208000/208694.jpg?1765150033",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/208694",
-      "updated_at": "2026-11-30T04:25:54.848856+01:00"
+      "updated_at": "2026-11-30T04:56:09.715682+01:00"
     },
     "matches": [
       {
@@ -5773,8 +5793,8 @@
             "id": 1388102,
             "summoner_name": "RDC TheCaptainZ#GOST",
             "name": "TheCaptainZ",
-            "is_leader": false,
-            "updated_at": "2026-11-30T04:40:55.061531+01:00"
+            "is_leader": true,
+            "updated_at": "2026-11-30T04:52:24.258048+01:00"
           },
           {
             "id": 2078282,
@@ -6197,7 +6217,7 @@
             "summoner_name": "UIC Goku#UIC",
             "name": "DiamondGoku",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:36:20.226792+01:00"
+            "updated_at": "2026-11-30T04:56:09.721171+01:00"
           },
           {
             "id": 2191184,
@@ -6379,10 +6399,10 @@
         "trackStats": true,
         "discordId": "412681251770728459",
         "rosterStatus": "staff",
-        "isCaptain": false,
-        "api_id": null,
-        "api_name": null,
-        "in_api_roster": false
+        "isCaptain": true,
+        "api_id": 2146402,
+        "api_name": "UIC Cerberus",
+        "in_api_roster": true
       },
       {
         "playerId": "UNKNOWN_LOCAL",
@@ -6402,7 +6422,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212473.jpg?1777401024",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212473",
-      "updated_at": "2026-11-30T04:24:47.153476+01:00"
+      "updated_at": "2026-11-30T15:36:17.668877+01:00"
     },
     "matches": [
       {
@@ -6424,39 +6444,39 @@
         },
         "team_lineup": [
           {
-            "id": 65134,
-            "summoner_name": "UIC Exi#QUAK",
-            "name": "FT Exi",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.807178+01:00"
-          },
-          {
             "id": 1387013,
             "summoner_name": "UIC Ryu Copeland#117",
             "name": "Ryu Copeland",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.875457+01:00"
-          },
-          {
-            "id": 1401242,
-            "summoner_name": "UIC Ace#ACE",
-            "name": "FT Ace",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.682820+01:00"
           },
           {
             "id": 1865835,
             "summoner_name": "UIC AutumnLeaf#Moo",
             "name": "L0rdMo",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.879383+01:00"
+            "updated_at": "2026-11-30T12:06:08.688617+01:00"
           },
           {
             "id": 2275674,
             "summoner_name": "UIC Kamo#tpt",
             "name": "Skorpa",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:49.796216+01:00"
+            "updated_at": "2026-11-30T12:06:08.685571+01:00"
+          },
+          {
+            "id": 65134,
+            "summoner_name": "UIC Exi#QUAK",
+            "name": "FT Exi",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.699081+01:00"
+          },
+          {
+            "id": 1401242,
+            "summoner_name": "UIC Ace#ACE",
+            "name": "FT Ace",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           }
         ],
         "enemy_lineup": [
@@ -6516,39 +6536,39 @@
         },
         "team_lineup": [
           {
-            "id": 65134,
-            "summoner_name": "UIC Exi#QUAK",
-            "name": "FT Exi",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.807178+01:00"
-          },
-          {
             "id": 1387013,
             "summoner_name": "UIC Ryu Copeland#117",
             "name": "Ryu Copeland",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.875457+01:00"
-          },
-          {
-            "id": 1401242,
-            "summoner_name": "UIC Ace#ACE",
-            "name": "FT Ace",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.682820+01:00"
           },
           {
             "id": 1865835,
             "summoner_name": "UIC AutumnLeaf#Moo",
             "name": "L0rdMo",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.879383+01:00"
+            "updated_at": "2026-11-30T12:06:08.688617+01:00"
+          },
+          {
+            "id": 65134,
+            "summoner_name": "UIC Exi#QUAK",
+            "name": "FT Exi",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.699081+01:00"
+          },
+          {
+            "id": 1401242,
+            "summoner_name": "UIC Ace#ACE",
+            "name": "FT Ace",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           },
           {
             "id": 2275674,
             "summoner_name": "UIC Kamo#tpt",
             "name": "Skorpa",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:49.796216+01:00"
+            "updated_at": "2026-11-30T12:06:08.685571+01:00"
           }
         ],
         "enemy_lineup": [
@@ -6598,7 +6618,7 @@
         "confirmed": true,
         "result": "2:1",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170184",
-        "updated_at": "2026-11-30T02:51:20.253482+01:00",
+        "updated_at": "2026-11-30T15:36:38.097691+01:00",
         "enemy_team": {
           "id": 212417,
           "name": "Elektrolyse &amp; Söhne",
@@ -6608,39 +6628,39 @@
         },
         "team_lineup": [
           {
-            "id": 65134,
-            "summoner_name": "UIC Exi#QUAK",
-            "name": "FT Exi",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.807178+01:00"
-          },
-          {
             "id": 1387013,
             "summoner_name": "UIC Ryu Copeland#117",
             "name": "Ryu Copeland",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.875457+01:00"
-          },
-          {
-            "id": 1401242,
-            "summoner_name": "UIC Ace#ACE",
-            "name": "FT Ace",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.682820+01:00"
           },
           {
             "id": 1865835,
             "summoner_name": "UIC AutumnLeaf#Moo",
             "name": "L0rdMo",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.879383+01:00"
+            "updated_at": "2026-11-30T12:06:08.688617+01:00"
+          },
+          {
+            "id": 65134,
+            "summoner_name": "UIC Exi#QUAK",
+            "name": "FT Exi",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.699081+01:00"
           },
           {
             "id": 2260756,
             "summoner_name": "ImALazyKid#Darth",
             "name": "Scogiro",
             "is_leader": false,
-            "updated_at": "2026-11-28T18:51:30.544527+01:00"
+            "updated_at": "2026-11-30T12:06:08.693774+01:00"
+          },
+          {
+            "id": 1401242,
+            "summoner_name": "UIC Ace#ACE",
+            "name": "FT Ace",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           }
         ],
         "enemy_lineup": [
@@ -6648,36 +6668,36 @@
             "id": 781191,
             "summoner_name": "Xaxi#Xax",
             "name": "Xaxii",
-            "is_leader": false,
-            "updated_at": "2026-11-30T04:26:17.116529+01:00"
+            "is_leader": true,
+            "updated_at": "2026-11-30T12:05:13.114807+01:00"
           },
           {
             "id": 2194727,
             "summoner_name": "Blue Ninja#EUW",
             "name": "BlueNinja",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:26:17.097514+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:05:13.120556+01:00"
           },
           {
             "id": 1504787,
             "summoner_name": "sc1lla#DIFF",
             "name": "sc1lla",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:36:52.211025+01:00"
+            "updated_at": "2026-11-30T12:05:13.132380+01:00"
           },
           {
             "id": 1911834,
             "summoner_name": "eXe Nima#EUW",
             "name": "_Nima_",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:26:17.100685+01:00"
+            "updated_at": "2026-11-30T12:05:13.117732+01:00"
           },
           {
             "id": 1249819,
             "summoner_name": "GG Mane#EUW",
             "name": "RG Mane",
             "is_leader": false,
-            "updated_at": "2026-11-30T04:26:17.106683+01:00"
+            "updated_at": "2026-11-30T12:05:13.129720+01:00"
           }
         ]
       },
@@ -6700,39 +6720,39 @@
         },
         "team_lineup": [
           {
-            "id": 65134,
-            "summoner_name": "UIC Exi#QUAK",
-            "name": "FT Exi",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.807178+01:00"
-          },
-          {
             "id": 1387013,
             "summoner_name": "UIC Ryu Copeland#117",
             "name": "Ryu Copeland",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.875457+01:00"
-          },
-          {
-            "id": 1664270,
-            "summoner_name": "UIC Loonz#Coach",
-            "name": "LoonzInLove",
-            "is_leader": true,
-            "updated_at": "2026-11-23T13:21:49.790308+01:00"
+            "updated_at": "2026-11-30T12:06:08.682820+01:00"
           },
           {
             "id": 1865835,
             "summoner_name": "UIC AutumnLeaf#Moo",
             "name": "L0rdMo",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.879383+01:00"
+            "updated_at": "2026-11-30T12:06:08.688617+01:00"
+          },
+          {
+            "id": 65134,
+            "summoner_name": "UIC Exi#QUAK",
+            "name": "FT Exi",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.699081+01:00"
+          },
+          {
+            "id": 1664270,
+            "summoner_name": "UIC Loonz#Coach",
+            "name": "LoonzInLove",
+            "is_leader": true,
+            "updated_at": "2026-11-30T12:06:08.679344+01:00"
           },
           {
             "id": 2275674,
             "summoner_name": "UIC Kamo#tpt",
             "name": "Skorpa",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:49.796216+01:00"
+            "updated_at": "2026-11-30T12:06:08.685571+01:00"
           }
         ],
         "enemy_lineup": [
@@ -6792,39 +6812,39 @@
         },
         "team_lineup": [
           {
-            "id": 65134,
-            "summoner_name": "UIC Exi#QUAK",
-            "name": "FT Exi",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.807178+01:00"
-          },
-          {
             "id": 1387013,
             "summoner_name": "UIC Ryu Copeland#117",
             "name": "Ryu Copeland",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.875457+01:00"
-          },
-          {
-            "id": 1401242,
-            "summoner_name": "UIC Ace#ACE",
-            "name": "FT Ace",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.682820+01:00"
           },
           {
             "id": 1865835,
             "summoner_name": "UIC AutumnLeaf#Moo",
             "name": "L0rdMo",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.879383+01:00"
+            "updated_at": "2026-11-30T12:06:08.688617+01:00"
           },
           {
             "id": 2275674,
             "summoner_name": "UIC Kamo#tpt",
             "name": "Skorpa",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:49.796216+01:00"
+            "updated_at": "2026-11-30T12:06:08.685571+01:00"
+          },
+          {
+            "id": 65134,
+            "summoner_name": "UIC Exi#QUAK",
+            "name": "FT Exi",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.699081+01:00"
+          },
+          {
+            "id": 1401242,
+            "summoner_name": "UIC Ace#ACE",
+            "name": "FT Ace",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           }
         ],
         "enemy_lineup": [
@@ -6832,36 +6852,36 @@
             "id": 781191,
             "summoner_name": "Xaxi#Xax",
             "name": "Xaxii",
-            "is_leader": false,
-            "updated_at": "2026-11-30T04:26:17.116529+01:00"
+            "is_leader": true,
+            "updated_at": "2026-11-30T12:05:13.114807+01:00"
           },
           {
             "id": 2194727,
             "summoner_name": "Blue Ninja#EUW",
             "name": "BlueNinja",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:26:17.097514+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:05:13.120556+01:00"
           },
           {
             "id": 1504787,
             "summoner_name": "sc1lla#DIFF",
             "name": "sc1lla",
             "is_leader": false,
-            "updated_at": "2026-11-23T13:36:52.211025+01:00"
+            "updated_at": "2026-11-30T12:05:13.132380+01:00"
           },
           {
             "id": 1911834,
             "summoner_name": "eXe Nima#EUW",
             "name": "_Nima_",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:26:17.100685+01:00"
+            "updated_at": "2026-11-30T12:05:13.117732+01:00"
           },
           {
             "id": 1249819,
             "summoner_name": "GG Mane#EUW",
             "name": "RG Mane",
             "is_leader": false,
-            "updated_at": "2026-11-30T04:26:17.106683+01:00"
+            "updated_at": "2026-11-30T12:05:13.129720+01:00"
           }
         ]
       },
@@ -6888,35 +6908,35 @@
             "summoner_name": "UIC Ryu Copeland#117",
             "name": "Ryu Copeland",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.875457+01:00"
-          },
-          {
-            "id": 1401242,
-            "summoner_name": "UIC Ace#ACE",
-            "name": "FT Ace",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
-          },
-          {
-            "id": 1664270,
-            "summoner_name": "UIC Loonz#Coach",
-            "name": "LoonzInLove",
-            "is_leader": true,
-            "updated_at": "2026-11-23T13:21:49.790308+01:00"
+            "updated_at": "2026-11-30T12:06:08.682820+01:00"
           },
           {
             "id": 1865835,
             "summoner_name": "UIC AutumnLeaf#Moo",
             "name": "L0rdMo",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.879383+01:00"
+            "updated_at": "2026-11-30T12:06:08.688617+01:00"
+          },
+          {
+            "id": 1664270,
+            "summoner_name": "UIC Loonz#Coach",
+            "name": "LoonzInLove",
+            "is_leader": true,
+            "updated_at": "2026-11-30T12:06:08.679344+01:00"
+          },
+          {
+            "id": 1401242,
+            "summoner_name": "UIC Ace#ACE",
+            "name": "FT Ace",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           },
           {
             "id": 2275674,
             "summoner_name": "UIC Kamo#tpt",
             "name": "Skorpa",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:49.796216+01:00"
+            "updated_at": "2026-11-30T12:06:08.685571+01:00"
           }
         ],
         "enemy_lineup": [
@@ -6976,39 +6996,39 @@
         },
         "team_lineup": [
           {
-            "id": 65134,
-            "summoner_name": "UIC Exi#QUAK",
-            "name": "FT Exi",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.807178+01:00"
-          },
-          {
             "id": 1387013,
             "summoner_name": "UIC Ryu Copeland#117",
             "name": "Ryu Copeland",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.875457+01:00"
-          },
-          {
-            "id": 1401242,
-            "summoner_name": "UIC Ace#ACE",
-            "name": "FT Ace",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.682820+01:00"
           },
           {
             "id": 1865835,
             "summoner_name": "UIC AutumnLeaf#Moo",
             "name": "L0rdMo",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.879383+01:00"
+            "updated_at": "2026-11-30T12:06:08.688617+01:00"
+          },
+          {
+            "id": 65134,
+            "summoner_name": "UIC Exi#QUAK",
+            "name": "FT Exi",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.699081+01:00"
+          },
+          {
+            "id": 1401242,
+            "summoner_name": "UIC Ace#ACE",
+            "name": "FT Ace",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           },
           {
             "id": 2275674,
             "summoner_name": "UIC Kamo#tpt",
             "name": "Skorpa",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:49.796216+01:00"
+            "updated_at": "2026-11-30T12:06:08.685571+01:00"
           }
         ],
         "enemy_lineup": [
@@ -7068,39 +7088,39 @@
         },
         "team_lineup": [
           {
-            "id": 65134,
-            "summoner_name": "UIC Exi#QUAK",
-            "name": "FT Exi",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.807178+01:00"
-          },
-          {
             "id": 1387013,
             "summoner_name": "UIC Ryu Copeland#117",
             "name": "Ryu Copeland",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.875457+01:00"
-          },
-          {
-            "id": 1401242,
-            "summoner_name": "UIC Ace#ACE",
-            "name": "FT Ace",
-            "is_leader": false,
-            "updated_at": "2026-11-23T13:21:49.804477+01:00"
+            "updated_at": "2026-11-30T12:06:08.682820+01:00"
           },
           {
             "id": 1865835,
             "summoner_name": "UIC AutumnLeaf#Moo",
             "name": "L0rdMo",
             "is_leader": true,
-            "updated_at": "2026-11-28T19:06:17.879383+01:00"
+            "updated_at": "2026-11-30T12:06:08.688617+01:00"
+          },
+          {
+            "id": 65134,
+            "summoner_name": "UIC Exi#QUAK",
+            "name": "FT Exi",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.699081+01:00"
+          },
+          {
+            "id": 1401242,
+            "summoner_name": "UIC Ace#ACE",
+            "name": "FT Ace",
+            "is_leader": false,
+            "updated_at": "2026-11-30T12:06:08.696427+01:00"
           },
           {
             "id": 2275674,
             "summoner_name": "UIC Kamo#tpt",
             "name": "Skorpa",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:49.796216+01:00"
+            "updated_at": "2026-11-30T12:06:08.685571+01:00"
           }
         ],
         "enemy_lineup": [
@@ -7140,6 +7160,26 @@
             "updated_at": "2026-11-22T18:51:55.724816+01:00"
           }
         ]
+      },
+      {
+        "id": 44942,
+        "match_id": 1170305,
+        "match_type": "playoff",
+        "match_day": 1,
+        "begin": "2026-12-05T14:00:00+01:00",
+        "confirmed": true,
+        "result": null,
+        "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170305",
+        "updated_at": "2026-11-30T15:36:23.007894+01:00",
+        "enemy_team": {
+          "id": 207571,
+          "name": "OMNI Falcons",
+          "team_tag": "OMNI",
+          "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/207571",
+          "logo_url": null
+        },
+        "team_lineup": [],
+        "enemy_lineup": []
       }
     ]
   },
@@ -7301,9 +7341,9 @@
         "discordId": "146378040006410240",
         "rosterStatus": "starter",
         "isCaptain": false,
-        "api_id": null,
-        "api_name": null,
-        "in_api_roster": false
+        "api_id": 2192699,
+        "api_name": "trancegodzx",
+        "in_api_roster": true
       },
       {
         "playerId": "0097",
@@ -7329,9 +7369,9 @@
         "discordId": "187645586739167233",
         "rosterStatus": "starter",
         "isCaptain": false,
-        "api_id": null,
-        "api_name": null,
-        "in_api_roster": false
+        "api_id": 1486717,
+        "api_name": "UIC Lynx",
+        "in_api_roster": true
       },
       {
         "playerId": "0099",
@@ -7354,6 +7394,16 @@
         "rosterStatus": "api_only",
         "isCaptain": true,
         "api_id": 2318334,
+        "in_api_roster": true,
+        "missing_in_local": true
+      },
+      {
+        "playerId": "UNKNOWN_LOCAL",
+        "gameName": "UIC Alexander#UIC",
+        "role": "UNKNOWN",
+        "rosterStatus": "api_only",
+        "isCaptain": false,
+        "api_id": 2242392,
         "in_api_roster": true,
         "missing_in_local": true
       },
@@ -7385,7 +7435,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/211000/211794.jpg?1790878967",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/211794",
-      "updated_at": "2026-11-30T04:23:59.573568+01:00"
+      "updated_at": "2026-11-30T15:35:51.594510+01:00"
     },
     "matches": [
       {
@@ -7417,8 +7467,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:22.550324+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T07:05:49.870505+01:00"
           },
           {
             "id": 1881159,
@@ -7469,7 +7519,7 @@
             "summoner_name": "Jίzzy el Rizzy#hs8x",
             "name": "Jizzy el Rizzy",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:35:24.450325+01:00"
+            "updated_at": "2026-11-30T04:54:33.231798+01:00"
           },
           {
             "id": 2325722,
@@ -7509,8 +7559,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:22.550324+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T07:05:49.870505+01:00"
           },
           {
             "id": 1881159,
@@ -7594,8 +7644,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:22.550324+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T07:05:49.870505+01:00"
           },
           {
             "id": 1881159,
@@ -7609,7 +7659,7 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-11-30T04:39:04.518907+01:00"
+            "updated_at": "2026-11-30T04:54:11.877125+01:00"
           },
           {
             "id": 2315892,
@@ -7673,7 +7723,7 @@
         "confirmed": true,
         "result": "2:0",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170170",
-        "updated_at": "2026-11-30T02:51:18.240703+01:00",
+        "updated_at": "2026-11-30T15:36:36.078308+01:00",
         "enemy_team": {
           "id": 212733,
           "name": "Ghost Impact Gaming Duckies",
@@ -7686,8 +7736,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:22.550324+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T07:05:49.870505+01:00"
           },
           {
             "id": 1881159,
@@ -7701,7 +7751,7 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-11-30T04:39:04.518907+01:00"
+            "updated_at": "2026-11-30T04:54:11.877125+01:00"
           },
           {
             "id": 2315892,
@@ -7730,8 +7780,8 @@
             "id": 2065514,
             "summoner_name": "LostGenesis#01871",
             "name": "LostGenesis",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:35:41.716276+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:47.393147+01:00"
           },
           {
             "id": 2200427,
@@ -7778,8 +7828,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:22.550324+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T07:05:49.870505+01:00"
           },
           {
             "id": 1577923,
@@ -7800,7 +7850,7 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-11-30T04:39:04.518907+01:00"
+            "updated_at": "2026-11-30T04:54:11.877125+01:00"
           },
           {
             "id": 2316693,
@@ -7815,8 +7865,8 @@
             "id": 2065514,
             "summoner_name": "LostGenesis#01871",
             "name": "LostGenesis",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:35:41.716276+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T04:55:47.393147+01:00"
           },
           {
             "id": 2200427,
@@ -7870,8 +7920,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:22.550324+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T07:05:49.870505+01:00"
           },
           {
             "id": 1881159,
@@ -7885,7 +7935,7 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-11-30T04:39:04.518907+01:00"
+            "updated_at": "2026-11-30T04:54:11.877125+01:00"
           },
           {
             "id": 2315892,
@@ -7962,8 +8012,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:22.550324+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T07:05:49.870505+01:00"
           },
           {
             "id": 1881159,
@@ -7977,7 +8027,7 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-11-30T04:39:04.518907+01:00"
+            "updated_at": "2026-11-30T04:54:11.877125+01:00"
           },
           {
             "id": 2315892,
@@ -8054,8 +8104,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-11-30T04:41:22.550324+01:00"
+            "is_leader": false,
+            "updated_at": "2026-11-30T07:05:49.870505+01:00"
           },
           {
             "id": 1881159,
@@ -8069,7 +8119,7 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-11-30T04:39:04.518907+01:00"
+            "updated_at": "2026-11-30T04:54:11.877125+01:00"
           },
           {
             "id": 2315892,
@@ -8412,7 +8462,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/211000/211165.jpg?1790244694",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/211165",
-      "updated_at": "2026-11-30T04:36:31.393082+01:00"
+      "updated_at": "2026-11-30T04:51:38.597025+01:00"
     },
     "matches": [
       {
@@ -8827,7 +8877,7 @@
             "summoner_name": "NTH Letzter tanz#NTH",
             "name": "Letzter Tanz",
             "is_leader": true,
-            "updated_at": "2026-11-30T04:41:33.679844+01:00"
+            "updated_at": "2026-11-30T04:55:27.119247+01:00"
           },
           {
             "id": 680501,
@@ -8841,7 +8891,7 @@
             "summoner_name": "movement#CN1",
             "name": "movementCN",
             "is_leader": false,
-            "updated_at": "2026-11-30T04:36:54.680730+01:00"
+            "updated_at": "2026-11-30T04:53:45.535584+01:00"
           },
           {
             "id": 2017145,
@@ -9036,7 +9086,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212432.jpg?1789934435",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212432",
-      "updated_at": "2026-11-30T04:24:43.108214+01:00"
+      "updated_at": "2026-11-30T04:54:56.655457+01:00"
     },
     "matches": [
       {
