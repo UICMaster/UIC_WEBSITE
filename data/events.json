@@ -11,5 +11,18 @@
     "image": "https://cdn.discordapp.com/guild-events/1576916990356881480/e3c5324d7a9ca120725ae4a8bda16a5d.png?size=1024",
     "competitors": [],
     "streamUrl": null
+  },
+  {
+    "id": "1577151025289236643",
+    "name": "UIC Ascend vs. Bielefeld eSports Alliance Zenkai · Playoffs",
+    "description": "Prime League, Playoffs. Termin bestätigt.\nSpiel: https://www.primeleague.gg/de/leagues/matches/1170283",
+    "type": "TOURNAMENT",
+    "highlight": false,
+    "start": "2026-12-05T13:00:00+00:00",
+    "end": "2026-12-05T16:00:00+00:00",
+    "location": "Prime League",
+    "image": "https://cdn.discordapp.com/guild-events/1577151025289236643/51dddfa67acf98daabc3355dcd29128d.png?size=1024",
+    "competitors": [],
+    "streamUrl": null
   }
 ]
