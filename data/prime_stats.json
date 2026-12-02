@@ -554,7 +554,7 @@
             "summoner_name": "BS Beat#0707",
             "name": "BS Beat",
             "is_leader": true,
-            "updated_at": "2026-12-01T04:53:38.831737+01:00"
+            "updated_at": "2026-12-01T07:06:17.571002+01:00"
           },
           {
             "id": 2032954,
@@ -720,7 +720,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212586.jpg?1790233362",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212586",
-      "updated_at": "2026-12-01T04:55:28.268310+01:00"
+      "updated_at": "2026-12-02T01:21:17.624319+01:00"
     },
     "matches": [
       {
@@ -732,7 +732,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170312",
-        "updated_at": "2026-12-01T06:05:51.316794+01:00",
+        "updated_at": "2026-12-02T01:21:47.971842+01:00",
         "enemy_team": null,
         "team_lineup": [
           {
@@ -1468,7 +1468,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212852.jpg?1792708654",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212852",
-      "updated_at": "2026-12-01T04:56:38.268938+01:00"
+      "updated_at": "2026-12-02T01:21:22.681346+01:00"
     },
     "matches": [
       {
@@ -2712,7 +2712,7 @@
             "summoner_name": "GIG Leon#SXY",
             "name": "Leon_Gaming9",
             "is_leader": true,
-            "updated_at": "2026-12-01T04:56:21.015089+01:00"
+            "updated_at": "2026-12-02T01:21:13.610155+01:00"
           },
           {
             "id": 2288985,
@@ -2732,7 +2732,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170283",
-        "updated_at": "2026-12-01T06:05:53.313093+01:00",
+        "updated_at": "2026-12-02T01:21:49.981860+01:00",
         "enemy_team": {
           "id": 211796,
           "name": "Bielefeld eSports Alliance Zenkai",
@@ -4145,7 +4145,7 @@
             "summoner_name": "TFT Emperor#dia2",
             "name": "emperortop",
             "is_leader": false,
-            "updated_at": "2026-12-01T03:26:10.826116+01:00"
+            "updated_at": "2026-12-01T16:06:18.483245+01:00"
           },
           {
             "id": 1594981,
@@ -4158,8 +4158,8 @@
             "id": 1566830,
             "summoner_name": "FiZZi#245",
             "name": "FIZZi",
-            "is_leader": false,
-            "updated_at": "2026-12-01T03:08:31.957521+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-01T07:06:38.811279+01:00"
           },
           {
             "id": 2330074,
@@ -6492,7 +6492,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212473.jpg?1777401024",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212473",
-      "updated_at": "2026-12-01T04:55:07.056470+01:00"
+      "updated_at": "2026-12-02T01:21:25.718597+01:00"
     },
     "matches": [
       {
@@ -6688,7 +6688,7 @@
         "confirmed": true,
         "result": "2:1",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170184",
-        "updated_at": "2026-12-01T06:06:07.480075+01:00",
+        "updated_at": "2026-12-01T16:52:09.156737+01:00",
         "enemy_team": {
           "id": 212417,
           "name": "Elektrolyse &amp; Söhne",
@@ -6738,15 +6738,15 @@
             "id": 781191,
             "summoner_name": "Xaxi#Xax",
             "name": "Xaxii",
-            "is_leader": false,
-            "updated_at": "2026-12-01T04:56:36.269281+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-01T07:06:41.873386+01:00"
           },
           {
             "id": 2194727,
             "summoner_name": "Blue Ninja#EUW",
             "name": "BlueNinja",
-            "is_leader": true,
-            "updated_at": "2026-12-01T04:56:36.246642+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-01T07:06:41.878766+01:00"
           },
           {
             "id": 1504787,
@@ -6760,14 +6760,14 @@
             "summoner_name": "eXe Nima#EUW",
             "name": "_Nima_",
             "is_leader": true,
-            "updated_at": "2026-12-01T04:56:36.250767+01:00"
+            "updated_at": "2026-12-01T07:06:41.876157+01:00"
           },
           {
             "id": 1249819,
             "summoner_name": "GG Mane#EUW",
             "name": "RG Mane",
             "is_leader": false,
-            "updated_at": "2026-12-01T04:56:36.258447+01:00"
+            "updated_at": "2026-12-01T07:06:41.886588+01:00"
           }
         ]
       },
@@ -6922,15 +6922,15 @@
             "id": 781191,
             "summoner_name": "Xaxi#Xax",
             "name": "Xaxii",
-            "is_leader": false,
-            "updated_at": "2026-12-01T04:56:36.269281+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-01T07:06:41.873386+01:00"
           },
           {
             "id": 2194727,
             "summoner_name": "Blue Ninja#EUW",
             "name": "BlueNinja",
-            "is_leader": true,
-            "updated_at": "2026-12-01T04:56:36.246642+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-01T07:06:41.878766+01:00"
           },
           {
             "id": 1504787,
@@ -6944,14 +6944,14 @@
             "summoner_name": "eXe Nima#EUW",
             "name": "_Nima_",
             "is_leader": true,
-            "updated_at": "2026-12-01T04:56:36.250767+01:00"
+            "updated_at": "2026-12-01T07:06:41.876157+01:00"
           },
           {
             "id": 1249819,
             "summoner_name": "GG Mane#EUW",
             "name": "RG Mane",
             "is_leader": false,
-            "updated_at": "2026-12-01T04:56:36.258447+01:00"
+            "updated_at": "2026-12-01T07:06:41.886588+01:00"
           }
         ]
       },
@@ -7240,7 +7240,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170305",
-        "updated_at": "2026-12-01T06:05:35.166505+01:00",
+        "updated_at": "2026-12-02T01:21:27.849136+01:00",
         "enemy_team": {
           "id": 207571,
           "name": "OMNI Falcons",
@@ -7439,9 +7439,9 @@
         "discordId": "187645586739167233",
         "rosterStatus": "starter",
         "isCaptain": false,
-        "api_id": null,
-        "api_name": null,
-        "in_api_roster": false
+        "api_id": 1486717,
+        "api_name": "UIC Lynx",
+        "in_api_roster": true
       },
       {
         "playerId": "0099",
@@ -7505,7 +7505,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/211000/211794.jpg?1790878967",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/211794",
-      "updated_at": "2026-12-01T04:54:23.279067+01:00"
+      "updated_at": "2026-12-01T18:51:11.768297+01:00"
     },
     "matches": [
       {
@@ -7537,8 +7537,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-12-01T04:56:22.030710+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-01T07:06:26.705072+01:00"
           },
           {
             "id": 1881159,
@@ -7629,8 +7629,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-12-01T04:56:22.030710+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-01T07:06:26.705072+01:00"
           },
           {
             "id": 1881159,
@@ -7714,8 +7714,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-12-01T04:56:22.030710+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-01T07:06:26.705072+01:00"
           },
           {
             "id": 1881159,
@@ -7793,7 +7793,7 @@
         "confirmed": true,
         "result": "2:0",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170170",
-        "updated_at": "2026-12-01T06:06:05.478800+01:00",
+        "updated_at": "2026-12-01T18:52:10.536859+01:00",
         "enemy_team": {
           "id": 212733,
           "name": "Ghost Impact Gaming Duckies",
@@ -7806,8 +7806,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-12-01T04:56:22.030710+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-01T07:06:26.705072+01:00"
           },
           {
             "id": 1881159,
@@ -7898,8 +7898,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-12-01T04:56:22.030710+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-01T07:06:26.705072+01:00"
           },
           {
             "id": 1577923,
@@ -7990,8 +7990,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-12-01T04:56:22.030710+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-01T07:06:26.705072+01:00"
           },
           {
             "id": 1881159,
@@ -8082,8 +8082,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-12-01T04:56:22.030710+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-01T07:06:26.705072+01:00"
           },
           {
             "id": 1881159,
@@ -8174,8 +8174,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": true,
-            "updated_at": "2026-12-01T04:56:22.030710+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-01T07:06:26.705072+01:00"
           },
           {
             "id": 1881159,
