@@ -730,7 +730,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212586.jpg?1790233362",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212586",
-      "updated_at": "2026-12-04T11:36:07.538549+01:00"
+      "updated_at": "2026-12-04T20:20:49.423545+01:00"
     },
     "matches": [
       {
@@ -742,7 +742,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170312",
-        "updated_at": "2026-12-04T11:36:37.086554+01:00",
+        "updated_at": "2026-12-04T20:21:17.816642+01:00",
         "enemy_team": null,
         "team_lineup": [
           {
@@ -1478,7 +1478,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212852.jpg?1792708654",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212852",
-      "updated_at": "2026-12-04T11:36:12.595720+01:00"
+      "updated_at": "2026-12-04T20:20:53.481433+01:00"
     },
     "matches": [
       {
@@ -1490,7 +1490,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170317",
-        "updated_at": "2026-12-04T11:36:42.135101+01:00",
+        "updated_at": "2026-12-04T20:21:22.850924+01:00",
         "enemy_team": null,
         "team_lineup": [],
         "enemy_lineup": []
@@ -2736,7 +2736,7 @@
             "summoner_name": "GIG Leon#SXY",
             "name": "Leon_Gaming9",
             "is_leader": true,
-            "updated_at": "2026-12-04T11:36:03.530067+01:00"
+            "updated_at": "2026-12-04T20:20:45.396291+01:00"
           },
           {
             "id": 2288985,
@@ -2756,7 +2756,7 @@
         "confirmed": true,
         "result": "2:0",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170283",
-        "updated_at": "2026-12-04T11:36:39.074436+01:00",
+        "updated_at": "2026-12-04T20:21:19.823446+01:00",
         "enemy_team": {
           "id": 211796,
           "name": "Bielefeld eSports Alliance Zenkai",
@@ -6526,7 +6526,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212473.jpg?1777401024",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212473",
-      "updated_at": "2026-12-04T11:36:15.677870+01:00"
+      "updated_at": "2026-12-04T20:20:56.538224+01:00"
     },
     "matches": [
       {
@@ -7274,7 +7274,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170305",
-        "updated_at": "2026-12-04T11:36:18.885432+01:00",
+        "updated_at": "2026-12-04T20:21:01.705778+01:00",
         "enemy_team": {
           "id": 207571,
           "name": "OMNI Falcons",
