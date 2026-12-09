@@ -544,7 +544,7 @@
             "summoner_name": "BS Beat#0707",
             "name": "BS Beat",
             "is_leader": true,
-            "updated_at": "2026-12-09T04:53:36.174327+01:00"
+            "updated_at": "2026-12-09T07:05:18.997781+01:00"
           },
           {
             "id": 2032954,
@@ -730,7 +730,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212586.jpg?1790233362",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212586",
-      "updated_at": "2026-12-09T04:55:27.806285+01:00"
+      "updated_at": "2026-12-09T20:20:51.635086+01:00"
     },
     "matches": [
       {
@@ -1478,7 +1478,7 @@
         "confirmed": true,
         "result": "2:1",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170416",
-        "updated_at": "2026-12-09T06:05:40.541838+01:00",
+        "updated_at": "2026-12-09T20:21:11.935468+01:00",
         "enemy_team": {
           "id": 90392,
           "name": "BS eSports",
@@ -1570,7 +1570,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170425",
-        "updated_at": "2026-12-09T06:05:27.460300+01:00",
+        "updated_at": "2026-12-09T20:21:02.884396+01:00",
         "enemy_team": null,
         "team_lineup": [],
         "enemy_lineup": []
@@ -1810,7 +1810,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212852.jpg?1792708654",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212852",
-      "updated_at": "2026-12-09T04:56:34.955591+01:00"
+      "updated_at": "2026-12-09T20:20:53.673272+01:00"
     },
     "matches": [
       {
@@ -3230,15 +3230,15 @@
             "id": 2288682,
             "summoner_name": "ârschbert#EUW",
             "name": "arschbert",
-            "is_leader": false,
-            "updated_at": "2026-12-09T04:52:08.800168+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-09T20:20:50.649175+01:00"
           },
           {
             "id": 2166030,
             "summoner_name": "GIG Leon#SXY",
             "name": "Leon_Gaming9",
             "is_leader": true,
-            "updated_at": "2026-12-09T04:56:19.464398+01:00"
+            "updated_at": "2026-12-09T20:20:50.644693+01:00"
           },
           {
             "id": 2288985,
@@ -3278,7 +3278,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170346",
-        "updated_at": "2026-12-09T06:05:26.444888+01:00",
+        "updated_at": "2026-12-09T20:21:01.880991+01:00",
         "enemy_team": {
           "id": 183341,
           "name": "Randomly Inting People",
@@ -7048,7 +7048,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212473.jpg?1777401024",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212473",
-      "updated_at": "2026-12-09T04:55:06.522875+01:00"
+      "updated_at": "2026-12-09T20:20:55.690334+01:00"
     },
     "matches": [
       {
@@ -7294,15 +7294,15 @@
             "id": 781191,
             "summoner_name": "Xaxi#Xax",
             "name": "Xaxii",
-            "is_leader": false,
-            "updated_at": "2026-12-09T04:56:34.653232+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-09T07:05:35.187358+01:00"
           },
           {
             "id": 2194727,
             "summoner_name": "Blue Ninja#EUW",
             "name": "BlueNinja",
-            "is_leader": true,
-            "updated_at": "2026-12-09T04:56:34.630679+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-09T07:05:35.193060+01:00"
           },
           {
             "id": 1504787,
@@ -7316,14 +7316,14 @@
             "summoner_name": "eXe Nima#EUW",
             "name": "_Nima_",
             "is_leader": true,
-            "updated_at": "2026-12-09T04:56:34.634897+01:00"
+            "updated_at": "2026-12-09T07:05:35.190251+01:00"
           },
           {
             "id": 1249819,
             "summoner_name": "GG Mane#EUW",
             "name": "RG Mane",
             "is_leader": false,
-            "updated_at": "2026-12-09T04:56:34.642030+01:00"
+            "updated_at": "2026-12-09T07:05:35.200963+01:00"
           }
         ]
       },
@@ -7478,15 +7478,15 @@
             "id": 781191,
             "summoner_name": "Xaxi#Xax",
             "name": "Xaxii",
-            "is_leader": false,
-            "updated_at": "2026-12-09T04:56:34.653232+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-09T07:05:35.187358+01:00"
           },
           {
             "id": 2194727,
             "summoner_name": "Blue Ninja#EUW",
             "name": "BlueNinja",
-            "is_leader": true,
-            "updated_at": "2026-12-09T04:56:34.630679+01:00"
+            "is_leader": false,
+            "updated_at": "2026-12-09T07:05:35.193060+01:00"
           },
           {
             "id": 1504787,
@@ -7500,14 +7500,14 @@
             "summoner_name": "eXe Nima#EUW",
             "name": "_Nima_",
             "is_leader": true,
-            "updated_at": "2026-12-09T04:56:34.634897+01:00"
+            "updated_at": "2026-12-09T07:05:35.190251+01:00"
           },
           {
             "id": 1249819,
             "summoner_name": "GG Mane#EUW",
             "name": "RG Mane",
             "is_leader": false,
-            "updated_at": "2026-12-09T04:56:34.642030+01:00"
+            "updated_at": "2026-12-09T07:05:35.200963+01:00"
           }
         ]
       },
@@ -7888,7 +7888,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170349",
-        "updated_at": "2026-12-09T06:05:35.528968+01:00",
+        "updated_at": "2026-12-09T20:21:06.919131+01:00",
         "enemy_team": {
           "id": 118189,
           "name": "Boosted Muchachos",
