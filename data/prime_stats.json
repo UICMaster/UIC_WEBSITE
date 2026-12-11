@@ -247,35 +247,35 @@
             "summoner_name": "TS Adonis#goat",
             "name": "Bayrischer Adonis",
             "is_leader": true,
-            "updated_at": "2026-12-06T21:36:06.872597+01:00"
+            "updated_at": "2026-12-10T14:35:39.080511+01:00"
           },
           {
             "id": 2196272,
             "summoner_name": "TS Waka#kami",
             "name": "Wakaikami",
             "is_leader": false,
-            "updated_at": "2026-12-06T21:21:40.565493+01:00"
+            "updated_at": "2026-12-10T14:35:39.088691+01:00"
           },
           {
             "id": 2327930,
-            "summoner_name": "TS Two Door#2dor",
+            "summoner_name": "2dor#2dor",
             "name": "Two Door",
             "is_leader": false,
-            "updated_at": "2026-12-06T21:36:06.883547+01:00"
+            "updated_at": "2026-12-10T14:35:39.099832+01:00"
           },
           {
             "id": 1810590,
             "summoner_name": "TS Jola27#UWU",
             "name": "Jola27",
             "is_leader": false,
-            "updated_at": "2026-12-06T21:21:40.559898+01:00"
+            "updated_at": "2026-12-10T14:35:39.094358+01:00"
           },
           {
             "id": 1027583,
             "summoner_name": "TS Sh0ckZzi#OWO",
             "name": "Sh0ckZz",
             "is_leader": false,
-            "updated_at": "2026-12-06T21:21:40.568263+01:00"
+            "updated_at": "2026-12-10T14:35:39.097221+01:00"
           }
         ]
       },
@@ -730,7 +730,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212586.jpg?1790233362",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212586",
-      "updated_at": "2026-12-10T09:35:28.497604+01:00"
+      "updated_at": "2026-12-11T02:50:34.564161+01:00"
     },
     "matches": [
       {
@@ -1478,7 +1478,7 @@
         "confirmed": true,
         "result": "2:1",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170416",
-        "updated_at": "2026-12-10T09:35:48.790782+01:00",
+        "updated_at": "2026-12-10T19:51:01.360632+01:00",
         "enemy_team": {
           "id": 90392,
           "name": "BS eSports",
@@ -1570,7 +1570,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170425",
-        "updated_at": "2026-12-10T09:35:40.729531+01:00",
+        "updated_at": "2026-12-11T02:50:40.745551+01:00",
         "enemy_team": null,
         "team_lineup": [],
         "enemy_lineup": []
@@ -1810,7 +1810,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212852.jpg?1792708654",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212852",
-      "updated_at": "2026-12-10T09:35:30.553235+01:00"
+      "updated_at": "2026-12-11T02:50:36.577601+01:00"
     },
     "matches": [
       {
@@ -3231,14 +3231,14 @@
             "summoner_name": "ârschbert#EUW",
             "name": "arschbert",
             "is_leader": true,
-            "updated_at": "2026-12-10T09:35:27.501823+01:00"
+            "updated_at": "2026-12-10T14:20:42.557787+01:00"
           },
           {
             "id": 2166030,
             "summoner_name": "GIG Leon#SXY",
             "name": "Leon_Gaming9",
             "is_leader": true,
-            "updated_at": "2026-12-10T09:35:27.497172+01:00"
+            "updated_at": "2026-12-11T02:50:32.569087+01:00"
           },
           {
             "id": 2288985,
@@ -3278,7 +3278,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170346",
-        "updated_at": "2026-12-10T09:35:39.727155+01:00",
+        "updated_at": "2026-12-11T02:50:44.806925+01:00",
         "enemy_team": {
           "id": 183341,
           "name": "Randomly Inting People",
@@ -7048,7 +7048,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212473.jpg?1777401024",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212473",
-      "updated_at": "2026-12-10T09:35:32.542984+01:00"
+      "updated_at": "2026-12-11T02:50:38.608790+01:00"
     },
     "matches": [
       {
@@ -7888,7 +7888,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170349",
-        "updated_at": "2026-12-10T09:35:43.761063+01:00",
+        "updated_at": "2026-12-11T02:50:49.817624+01:00",
         "enemy_team": {
           "id": 118189,
           "name": "Boosted Muchachos",
