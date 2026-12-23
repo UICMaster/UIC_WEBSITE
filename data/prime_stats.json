@@ -1758,17 +1758,17 @@
       },
       {
         "playerId": "9999",
-        "gameName": "UIC Davy",
+        "gameName": "Davy",
         "tagLine": "JGL",
         "role": "JGL",
         "puuid": "iHGuc5nUsaonKh269ravoxO5BctQxMI6hMxnQkQQ2bU6RsF6LzTuJXsc_Mx8_S2dH7Pq7NTFhmuahQ",
         "trackStats": true,
         "discordId": "415606674120900628",
         "rosterStatus": "starter",
-        "isCaptain": true,
-        "api_id": 925501,
-        "api_name": "Davyjgl",
-        "in_api_roster": true
+        "isCaptain": false,
+        "api_id": null,
+        "api_name": null,
+        "in_api_roster": false
       },
       {
         "playerId": "0088",
@@ -1847,6 +1847,16 @@
         "rosterStatus": "api_only",
         "isCaptain": false,
         "api_id": 2291693,
+        "in_api_roster": true,
+        "missing_in_local": true
+      },
+      {
+        "playerId": "UNKNOWN_LOCAL",
+        "gameName": "UIC Davy#JGL",
+        "role": "UNKNOWN",
+        "rosterStatus": "api_only",
+        "isCaptain": true,
+        "api_id": 925501,
         "in_api_roster": true,
         "missing_in_local": true
       },
